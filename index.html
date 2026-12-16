@@ -49,7 +49,7 @@ html,body{width:100%;height:100%;background:#0a0618;overflow:hidden;font-family:
 #panel button.big{font-size:20px;padding:12px 20px}#panel #status{overflow:hidden;text-overflow:ellipsis;max-width:130px;flex:0 1 auto}#panel>*{flex-shrink:0}#panel #status{flex-shrink:1}
 #panel .sp{flex:1}
 #status{font-weight:800;color:#ffd23f}
-#intro .box{max-height:100vh;overflow:hidden;box-sizing:border-box}#logoimg{max-height:30vh;width:auto;max-width:100%}
+#intro .box{max-height:100vh;overflow:hidden;box-sizing:border-box}#logoimg{max-height:25vh;width:auto;max-width:100%}
 .ov{position:fixed;inset:0;background:#000c;z-index:80;display:none;align-items:center;justify-content:center}
 .ov .box{background:#1a0f45;border:4px solid #ffd23f;border-radius:20px;padding:20px;max-width:96vw;max-height:92vh;overflow:auto;font-size:15px}
 .ov h2{font-family:'Lilita One';color:#ffd23f;margin-bottom:8px}
@@ -85,6 +85,7 @@ html,body{width:100%;height:100%;background:#0a0618;overflow:hidden;font-family:
     <div style="font-size:22px;margin:6px 0 26px;line-height:1.5">Participantes: <b style="color:#ffd23f">Xet de cidcidoso</b><br>Host: <b style="color:#ffd23f">Ele mesmo, Cid Cidoso</b></div>
     <div style="margin:0 0 22px;font-size:34px;font-family:'Lilita One',sans-serif;display:flex;align-items:center;justify-content:center;gap:16px">👥 Número de Participantes: <input id="maxp" type="number" min="0" max="1000" step="1" value="0" title="0 = sem limite" style="width:150px;font:inherit;font-size:40px;padding:6px 14px;border-radius:14px;border:4px solid #ffd23f;background:#1a0b3d;color:#fff;text-align:center"></div>
     <div style="margin:-12px 0 22px;font-size:18px;opacity:.7">0 = sem limite</div>
+    <div style="margin:-8px 0 16px"><button id="blink" style="font-size:20px;padding:8px 22px">📝 Vincular perguntas.txt (marcar # nas usadas)</button></div>
     <button id="bcon" style="font-size:36px;padding:18px 56px">▶ Começar</button>
     <div style="margin-top:26px;font-size:18px;opacity:.75">🎮 Feito por <a href="https://riba.com.br" target="_blank" rel="noopener" style="color:#ffd23f;text-decoration:underline">Riba</a></div>
     <div id="introst" style="margin-top:12px;font-size:18px;color:#ffd23f;min-height:24px"></div>
@@ -98,7 +99,7 @@ html,body{width:100%;height:100%;background:#0a0618;overflow:hidden;font-family:
   <span id="catbox" style="display:none;align-items:center;gap:8px">📚 <select id="qcat" title="Categoria da próxima rodada" style="padding:8px 12px;width:250px"></select> <select id="qlvl" title="Nível da próxima rodada" style="padding:8px 12px;width:150px"></select></span>
   <button id="bstart" class="go big">▶ Iniciar rodada</button>
   <label id="subbox" title="Só quem é sub entra com !jogo" style="display:none"><input type="checkbox" id="subonly" checked> ⭐ Só subs</label>
-  <label id="tmbox" title="Tempo da rodada em segundos (0 = sem limite, você encerra manualmente)">⏱ <input id="qtime" type="number" min="0" max="600" step="5" value="30" style="width:64px;font:inherit;padding:4px 8px;border-radius:8px;border:2px solid #5b2bd8;background:#0d0726;color:#fff"> s</label>
+  <label id="tmbox" title="Tempo da rodada em segundos (0 = sem limite, você encerra manualmente)">⏱ <input id="qtime" type="number" min="0" max="600" step="5" value="0" style="width:64px;font:inherit;padding:4px 8px;border-radius:8px;border:2px solid #5b2bd8;background:#0d0726;color:#fff"> s</label>
   <button id="bfinish" class="warn big" style="display:none">👁 Ver a Resposta Correta</button>
   <button id="bback" class="gray" style="display:none">↩ Voltar às perguntas</button>
   <button id="bfinal">🎡 Roleta</button>
@@ -370,7 +371,30 @@ function nextQ(cat,lv){
   const ok=G.qs.filter(q=>(!cat||q.cat===cat)&&(!lv||(lv==='-'?!q.lv:q.lv===lv))&&!isUsed(q));
   if(!ok.length)return null;
   const q=G.optShuffle===false?ok[0]:ok[Math.floor(Math.random()*ok.length)];
-  USED.add(qk(q));saveUsed();return q;
+  USED.add(qk(q));saveUsed();markFile(q);return q;
+}
+/* ---- marca # na frente da pergunta usada no perguntas.txt (servidor local OU arquivo vinculado) ---- */
+let FH=null,fchain=Promise.resolve();
+const markText=(txt,qq)=>{const nl=txt.includes('\r\n')?'\r\n':'\n',L=txt.split(/\r?\n/);let ch=false;
+  for(let i=0;i<L.length;i++){const l=L[i];if(l.trim().startsWith('#'))continue;const p=l.split('|').map(x=>x.trim());const t=p.length>=6?p[2]:p[0];if(t===qq){L[i]='# '+l;ch=true;break;}}
+  return ch?L.join(nl):null;};
+function markFile(q){
+  fchain=fchain.then(async()=>{
+    try{
+      if(/^https?:/.test(location.protocol)){const r=await fetch('/marcar',{method:'POST',body:JSON.stringify({q:q.q})});if(r.ok)return;}
+      if(FH){const f=await FH.getFile(),nt=markText(await f.text(),q.q);if(nt!==null){const w=await FH.createWritable();await w.write(nt);await w.close();}}
+    }catch(e){}
+  });
+}
+const idb=(m,v)=>new Promise(res=>{try{const o=indexedDB.open('tw1db',1);o.onupgradeneeded=()=>o.result.createObjectStore('k');o.onerror=()=>res(null);o.onsuccess=()=>{const t=o.result.transaction('k',m==='get'?'readonly':'readwrite'),s=t.objectStore('k'),r=m==='get'?s.get('fh'):s.put(v,'fh');r.onsuccess=()=>res(r.result||null);r.onerror=()=>res(null);};}catch(e){res(null);}});
+async function useFH(h,ask){
+  try{let p=await h.queryPermission({mode:'readwrite'});if(p!=='granted'&&ask)p=await h.requestPermission({mode:'readwrite'});
+    if(p!=='granted')return false;FH=h;const t=await (await h.getFile()).text();if(parseQs(t).length>=3)loadQs(t,'perguntas.txt (vinculado)');linkUI();return true;}catch(e){return false;}
+}
+function linkUI(){const b=$('blink');if(b)b.textContent=FH?'📝 perguntas.txt vinculado ✔ (marca # nas usadas)':'📝 Vincular perguntas.txt (marcar # nas usadas)';}
+async function linkFile(){
+  if(!window.showOpenFilePicker){toast('Seu navegador não permite vincular arquivo. Use o Chrome/Edge ou o iniciar.bat',5);return;}
+  try{const [h]=await showOpenFilePicker({types:[{description:'perguntas.txt',accept:{'text/plain':['.txt']}}]});if(await useFH(h,true))idb('put',h);}catch(e){}
 }
 function resetUsed(){USED.clear();saveUsed();buildFilters();toast('♻ Todas as perguntas voltaram a ficar disponíveis',4);}
 function img(url){
@@ -498,7 +522,7 @@ function startFinal(){
 // giro automático: muitos jogadores = 2s; poucos = mais tempo, até 10s com 2 jogadores
 function autoDur(n){const t=1-Math.log(Math.max(2,n)/2)/Math.log(25);return 2+8*Math.max(0,Math.min(1,t));}
 // com mais de 20 na roleta, cada rodada elimina vários (no mínimo 5): vários giros seguidos
-const maxK=n=>Math.max(1,Math.floor(n*.25));
+const maxK=n=>Math.max(1,Math.floor(n*.5));
 function elimCount(n){return Math.min(3,maxK(n));}
 let kUser=false;
 function elimK(n){const v=parseInt($('elimn').value,10);return Math.max(1,Math.min(maxK(n),isNaN(v)?elimCount(n):v));}
@@ -1045,9 +1069,12 @@ addEventListener('resize',fit);
 
 /* ============ WIRING ============ */
 const CANAL='cidcidoso';
-const startIntro=()=>{connect(CANAL);$('intro').style.display='none';};
+const startIntro=async()=>{
+  if(!FH&&!/^https?:/.test(location.protocol)){const h=await idb('get');if(h)await useFH(h,true);}
+  connect(CANAL);$('intro').style.display='none';};
+$('blink').onclick=linkFile;
+if(/^https?:/.test(location.protocol))$('blink').style.display='none';
 $('bcon').onclick=startIntro;
-{const sv=store('tw1_qtime');if(sv!==null&&sv!==undefined&&sv!=='')$('qtime').value=sv;}
 $('bstart').onclick=startRound;
 $('bfinish').onclick=finishRound;
 $('bfinal').onclick=startFinal;
