@@ -433,7 +433,7 @@ function setLook(p,arr){
 }
 function vote(p,n){
   if(!p||!p.alive)return;
-  if(G.phase==='question'){ if(n>=1&&n<=3){if(p.choice!==n)SND.play('vote',60);p.choice=n;} }
+  if(G.phase==='question'||G.phase==='opening'){ if(n>=1&&n<=3){if(p.choice!==n)SND.play('vote',60);p.choice=n;} }
   else if(G.phase==='final'){
     const N=G.slots.length; if(n<1||n>N)return;
     if(G.slots[n-1]&&G.slots[n-1]!==p)return;
@@ -447,14 +447,14 @@ function handleChat(key,name,msg,isSub){
   if(isSub){const pp=G.players.get(key);if(pp)pp.sub=true;}
   {const sp=G.players.get(key);const tx=String(msg).trim();if(sp&&tx){sp.say=tx.slice(0,80);sp.sayT=15;}}
   // SOMENTE comandos pré-programados são interpretados; todo o resto é ignorado.
-  const now=performance.now(); if(now-(lastCmd[key]||0)<250)return; 
-  const w=String(msg).trim().split(/\s+/)[0]||'';
-  if(/^!jogo$/i.test(w)){lastCmd[key]=now;join(key,name,isSub);return;}
+  const now=performance.now();
+  const w=String(msg).trim().split(/\s+/)[0]||'';const ck=key+'|'+w.toLowerCase(); if(now-(lastCmd[ck]||0)<250)return; 
+  if(/^!jogo$/i.test(w)){lastCmd[ck]=now;join(key,name,isSub);return;}
   // códigos de teste (desenvolvedor): ---jogo--- entra ignorando "Só subs"; ---1---, ---2---, ---3--- votam
-  if(/^---jogo---$/i.test(w)){lastCmd[key]=now;join(key,name,isSub,true);return;}
-  {const dm=/^---(\d{1,3})---$/.exec(w);if(dm){lastCmd[key]=now;const dp=G.players.get(key);if(dp)vote(dp,parseInt(dm[1],10));return;}}
+  if(/^---jogo---$/i.test(w)){lastCmd[ck]=now;join(key,name,isSub,true);return;}
+  {const dm=/^---(\d{1,3})---$/.exec(w);if(dm){lastCmd[ck]=now;const dp=G.players.get(key);if(dp)vote(dp,parseInt(dm[1],10));return;}}
   const m=/^#([A-Za-z0-9]{1,10})$/.exec(w); if(!m)return;
-  lastCmd[key]=now;
+  lastCmd[ck]=now;
   const p=G.players.get(key); if(!p)return;
   if(/^[0-9]{1,3}$/.test(m[1])){vote(p,parseInt(m[1],10));return;}
   const arr=parseCode(m[1]); if(!arr)return;
@@ -510,7 +510,7 @@ function lockRound(){
 }
 function finishRound(){
   if(G.phase!=='question')return;
-  ask('Posso apertar?',()=>{if(G.phase!=='question')return;SND.play('lock',0);SND.mode('silent');G.beat=false;G.dinged=false;G.phase='locked';G.lockT=0;G.launched=false;G.returned=false;});
+  ask('Posso apertar?',()=>{if(G.phase!=='question')return;if(G.qLimit>0&&G.qLeft<=0)return;G.qLimit=Math.max(1,G.qLimit);G.qLeft=0;G.qExtra=3;}); // encerra com os 3 s extras do delay, para os votos que ainda estão chegando
 }
 function askFinal(){ask('Quer mesmo ir para a Roleta Final agora?',startFinal);}
 function startFinal(){
@@ -1041,7 +1041,7 @@ function updateUI(){
   const sh=(id,v)=>{const e=$(id),d=v?(id==='spinbox'?'flex':'inline-block'):'none';if(e.style.display!==d)e.style.display=d;};
   sh('bstart',ph==='lobby'||ph==='between');
   sh('bfinish',ph==='opening'||ph==='question');
-  $('bfinish').disabled=ph!=='question';
+  $('bfinish').disabled=!(ph==='question'&&!(G.qLimit>0&&G.qLeft<=0));
   sh('bfinal',ph==='lobby'||ph==='between');
   {const tm=$('timer'),tx=$('timerx'),on=ph==='question'&&G.qLimit>0,ex=on&&G.qLeft<=0;
    if(on){const v=ex?Math.ceil(G.qExtra):Math.ceil(G.qLeft);if(tm.textContent!==String(v))tm.textContent=v;tm.style.background=ex?'#3b8de2':v<=5?'#ff4d4d':'#ffd23f';tm.style.color=(ex||v<=5)?'#fff':'#2a0f7a';}
