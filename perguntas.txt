@@ -1,32 +1,34 @@
-# Escolha Sabiamente — perguntas DIFÍCEIS
+# Escolha Sabiamente — NOVAS perguntas (difíceis)
 # Formato: Pergunta | resposta 1 | resposta 2 | resposta 3  (a correta começa com *)
-Qual é o número atômico do tungstênio? | 47 | *74 | 82
-Em que ano foi deposto Rômulo Augústulo, o último imperador romano do Ocidente? | 410 | 395 | *476
-Qual é a capital do Cazaquistão? | Almaty | *Astana | Bisqueque
-Qual é o menor osso do corpo humano? | Martelo | Bigorna | *Estribo
-Qual é o rio mais extenso da Europa? | Danúbio | *Volga | Reno
-Quem escreveu "Grande Sertão: Veredas"? | Graciliano Ramos | Jorge Amado | *João Guimarães Rosa
-Qual tratado dividiu as terras do Novo Mundo entre Portugal e Espanha em 1494? | Tratado de Utrecht | *Tratado de Tordesilhas | Tratado de Madri
-Qual é o maior deserto do mundo, contando os polares? | Saara | Gobi | *Antártico
-Quem formulou, de forma independente de Darwin, a teoria da evolução por seleção natural? | Gregor Mendel | *Alfred Russel Wallace | Thomas Huxley
-Quem foi o primeiro presidente civil do Brasil? | Deodoro da Fonseca | Floriano Peixoto | *Prudente de Morais
-Qual é a montanha mais alta do Brasil? | Pico da Bandeira | *Pico da Neblina | Monte Roraima
-Qual cientista propôs o princípio da incerteza? | Niels Bohr | *Werner Heisenberg | Erwin Schrödinger
-Qual é a capital da Austrália? | Sydney | Melbourne | *Camberra
-Qual é o planeta mais quente do Sistema Solar? | Mercúrio | *Vênus | Marte
-Quantos cromossomos tem uma célula humana normal (não reprodutiva)? | 44 | *46 | 48
-Quem compôs "As Quatro Estações"? | Bach | Händel | *Vivaldi
-Qual tratado encerrou a Primeira Guerra Mundial com a Alemanha, em 1919? | Tratado de Viena | *Tratado de Versalhes | Tratado de Paris
-Qual é o gás mais abundante na atmosfera terrestre? | Oxigênio | Argônio | *Nitrogênio
-Quem escreveu "O Príncipe"? | Thomas Hobbes | Erasmo de Roterdã | *Nicolau Maquiavel
-Qual é a unidade de medida da resistência elétrica? | Volt | *Ohm | Watt
-Em que cidade fica o Museu Hermitage? | Moscou | *São Petersburgo | Kiev
-Qual é a maior lua de Saturno? | Europa | Ganimedes | *Titã
-Quem descobriu a penicilina? | Louis Pasteur | Robert Koch | *Alexander Fleming
-Qual era o nome do navio em que Charles Darwin viajou ao redor do mundo? | HMS Victory | *HMS Beagle | HMS Endeavour
-Qual país tem o maior número de fusos horários, contando seus territórios? | Rússia | Estados Unidos | *França
-Qual é o ponto mais profundo dos oceanos? | Fossa de Porto Rico | *Fossa das Marianas | Fossa de Java
-Quem escreveu "Crítica da Razão Pura"? | Hegel | Nietzsche | *Immanuel Kant
-Qual é a língua mais falada do mundo como língua nativa? | Inglês | Espanhol | *Mandarim
-Qual é a galáxia espiral de grande porte mais próxima da Via Láctea? | Triângulo | *Andrômeda | Sombreiro
-Quanto é 15% de 240? | 32 | *36 | 40
+Qual é a capital do Butão? | Katmandu | Daca | *Timbu
+Qual é o elemento químico mais abundante na crosta terrestre, em massa? | Silício | *Oxigênio | Alumínio
+Em que ano começou a Revolução Francesa? | 1776 | 1804 | *1789
+Quem pintou "Guernica"? | Salvador Dalí | Joan Miró | *Pablo Picasso
+Qual é o maior lago do mundo em área de superfície? | Lago Superior | *Mar Cáspio | Lago Vitória
+Quem escreveu "Crime e Castigo"? | Liev Tolstói | Anton Tchekhov | *Fiódor Dostoiévski
+Qual é a velocidade aproximada do som no ar? | 120 m/s | *340 m/s | 1.000 m/s
+Como se chama a divisão celular que gera duas células filhas idênticas? | Meiose | Osmose | *Mitose
+Em que ano aconteceu a Batalha de Waterloo? | 1805 | *1815 | 1830
+Qual é a capital do Canadá? | Toronto | Montreal | *Ottawa
+Qual planeta do Sistema Solar tem o dia mais longo, ou seja, a rotação mais lenta? | Mercúrio | *Vênus | Júpiter
+Quem foi o primeiro ser humano a ir ao espaço? | Neil Armstrong | Alan Shepard | *Yuri Gagarin
+Quem escreveu "Orgulho e Preconceito"? | Charlotte Brontë | Mary Shelley | *Jane Austen
+Qual vitamina o corpo produz quando a pele recebe luz do sol? | Vitamina C | *Vitamina D | Vitamina K
+Qual é a fórmula química da água oxigenada? | H2O | HClO | *H2O2
+Qual é o país mais populoso da África? | Egito | Etiópia | *Nigéria
+Quem escreveu "Vidas Secas"? | Rachel de Queiroz | José Lins do Rego | *Graciliano Ramos
+Qual era a capital do Brasil antes de ser o Rio de Janeiro? | São Paulo | Recife | *Salvador
+Qual estreito separa a Ásia da América do Norte? | Estreito de Gibraltar | *Estreito de Bering | Estreito de Magalhães
+Qual é o maior órgão do corpo humano? | Fígado | Intestino | *Pele
+Qual cidade sediou os Jogos Olímpicos de 1992? | Atlanta | Seul | *Barcelona
+Qual é a capital da Turquia? | Istambul | Izmir | *Ancara
+Qual metal é líquido à temperatura ambiente? | Chumbo | Estanho | *Mercúrio
+Qual matemático ficou famoso por um "Último Teorema"? | Leonhard Euler | Carl Friedrich Gauss | *Pierre de Fermat
+Quantos lados tem um dodecágono? | 10 | 14 | *12
+Qual é a raiz cúbica de 343? | 6 | 8 | *7
+Qual país tem a maior costa do mundo? | Rússia | Austrália | *Canadá
+Quem completou a primeira volta ao mundo depois da morte de Magalhães? | Vasco da Gama | Américo Vespúcio | *Juan Sebastián Elcano
+Qual elemento químico tem o símbolo Sn? | Sódio | Enxofre | *Estanho
+Qual é a distância aproximada entre a Terra e o Sol? | 15 milhões de km | 1,5 bilhão de km | *150 milhões de km
+Em qual peça de Shakespeare aparece o personagem Iago? | Macbeth | Hamlet | *Otelo
+Qual é a capital da Nova Zelândia? | Auckland | Christchurch | *Wellington
