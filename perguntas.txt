@@ -1,135 +1,312 @@
 # TENTACID — perguntas
-# Formato: Pergunta | resposta 1 | resposta 2 | resposta 3  (a correta começa com *)
-Qual é a capital da Mongólia? | Pyongyang | Astana | *Ulan Bator
-Qual país tem o maior número de ilhas do mundo? | Indonésia | *Suécia | Filipinas
-Qual é o ponto mais alto da África? | Monte Stanley | Monte Quênia | *Monte Quilimanjaro
-Qual é a capital da Nigéria? | *Abuja | Lagos | Kano
-Qual é o menor país da América do Sul em área? | *Suriname | Uruguai | Guiana
-Entre quais países fica o Lago Titicaca? | Chile e Argentina | Equador e Colômbia | *Peru e Bolívia
-Qual é a capital do Marrocos? | Casablanca | *Rabat | Marrakech
-Qual rio passa por Budapeste? | Elba | Reno | *Danúbio
-Qual é o maior país da América Central em área? | Honduras | Costa Rica | *Nicarágua
-Em qual país fica Machu Picchu? | Equador | Bolívia | *Peru
-Qual é a capital da Suíça? | *Berna | Zurique | Genebra
-Qual estreito liga o Mar Negro ao Mar de Mármara? | Gibraltar | Dardanelos | *Bósforo
-Qual é a ilha mais populosa do mundo? | *Java | Grã-Bretanha | Honshu
-Qual é o maior estado brasileiro em área? | *Amazonas | Mato Grosso | Pará
-Qual é a capital do Vietnã? | Ho Chi Minh | *Hanói | Da Nang
-Em qual país fica a cidade de Timbuktu? | *Mali | Níger | Chade
-Qual é a capital da Etiópia? | Cartum | Nairóbi | *Adis Abeba
-Qual destes países não tem saída para o mar? | *Bolívia | Uruguai | Chile
-Quem foi o primeiro imperador romano? | Nero | Júlio César | *Augusto
-Em que ano caiu o Muro de Berlim? | 1985 | *1989 | 1991
-Qual civilização construiu Machu Picchu? | Maia | Asteca | *Inca
-Quem liderou a Revolução Cubana ao lado de Che Guevara? | *Fidel Castro | Salvador Allende | Hugo Chávez
-Qual rei francês ficou conhecido como "Rei Sol"? | Carlos X | *Luís XIV | Luís XVI
-Em que ano foi assinada a Lei Áurea? | 1871 | 1885 | *1888
-Em que ano Santos Dumont voou com o 14-Bis em Paris? | 1901 | *1906 | 1914
-Qual guerra aconteceu na península coreana entre 1950 e 1953? | *Guerra da Coreia | Guerra do Golfo | Guerra do Vietnã
-Qual imperador mongol fundou o maior império contíguo da história? | Tamerlão | Kublai Khan | *Gengis Khan
-Qual líder da Inconfidência Mineira foi executado em 1792? | *Tiradentes | Frei Caneca | Cipriano Barata
-Em que ano Pedro Álvares Cabral chegou ao Brasil? | 1492 | *1500 | 1530
-Qual presidente do Brasil inaugurou Brasília em 1960? | *Juscelino Kubitschek | Jânio Quadros | Getúlio Vargas
-Qual país lançou o primeiro satélite artificial, o Sputnik? | *União Soviética | China | Estados Unidos
-Qual batalha de 1066 levou à conquista normanda da Inglaterra? | Azincourt | *Hastings | Crécy
-Qual faraó teve o túmulo encontrado quase intacto por Howard Carter em 1922? | Ramsés II | *Tutancâmon | Quéops
-Qual cidade foi destruída pela erupção do Vesúvio em 79 d.C., junto com Herculano? | Siracusa | Cartago | *Pompeia
-Quem escreveu as 95 teses que iniciaram a Reforma Protestante? | João Calvino | *Martinho Lutero | Ulrico Zuínglio
-Qual potência concedeu a independência à Índia em 1947? | *Reino Unido | França | Portugal
-Qual acordo de 1648 encerrou a Guerra dos Trinta Anos? | Tratado de Utrecht | *Paz de Vestfália | Tratado de Versalhes
-Qual elemento químico tem o símbolo Pb? | Prata | *Chumbo | Platina
-Qual cientista formulou as três leis do movimento planetário? | Nicolau Copérnico | Galileu Galilei | *Johannes Kepler
-Qual é a unidade de medida da frequência? | *Hertz | Joule | Pascal
-Qual organela celular é responsável pela respiração celular? | *Mitocôndria | Ribossomo | Lisossomo
-Qual é o pH da água pura a 25 °C? | 0 | *7 | 14
-Qual planeta anão está no cinturão de asteroides? | *Ceres | Éris | Haumea
-Qual é o gás nobre mais leve? | *Hélio | Neônio | Argônio
-Qual cientista descobriu a radioatividade natural em 1896? | *Henri Becquerel | Marie Curie | Ernest Rutherford
-Quantos elementos químicos há na tabela periódica atual? | 108 | *118 | 120
-Qual lei de Newton fala de ação e reação? | *Terceira Lei | Segunda Lei | Primeira Lei
-Qual é o maior osso do braço? | Ulna | Rádio | *Úmero
-Qual hormônio regula o açúcar no sangue? | Tiroxina | *Insulina | Adrenalina
-Qual tipo sanguíneo é considerado doador universal? | AB positivo | A negativo | *O negativo
-Em qual camada da atmosfera ocorre a maior parte dos fenômenos do tempo? | *Troposfera | Estratosfera | Mesosfera
-Quantos corações tem um polvo? | 1 | 2 | *3
-Qual é o animal vivo mais pesado do mundo? | *Baleia-azul | Elefante-africano | Tubarão-baleia
-O que mede a escala Richter? | A velocidade do vento | *A magnitude de terremotos | A temperatura
-Quem criou a teoria da relatividade geral? | *Albert Einstein | Niels Bohr | Isaac Newton
-Qual é a fórmula química do sal de cozinha? | *NaCl | CaCO3 | KCl
-Qual é a estrela mais próxima da Terra depois do Sol? | Betelgeuse | *Proxima Centauri | Sirius
-Qual telescópio espacial foi lançado em 1990? | *Hubble | Kepler | James Webb
-Qual metal é o melhor condutor de eletricidade? | Ouro | *Prata | Cobre
-Quantos ossos tem a mão humana, contando o punho? | 19 | *27 | 33
-Quais células do sangue combatem infecções? | *Leucócitos | Plaquetas | Hemácias
-Qual vitamina previne o escorbuto? | Vitamina B12 | *Vitamina C | Vitamina D
-Em quantos kelvins a água ferve ao nível do mar? | 273 | *373 | 473
-O que é um ano-luz? | *Uma unidade de distância | Uma unidade de velocidade | Uma unidade de tempo
-Quem escreveu "Dom Quixote"? | Gil Vicente | Luís de Camões | *Miguel de Cervantes
-Quem escreveu "Os Lusíadas"? | *Luís de Camões | Eça de Queirós | Fernando Pessoa
-Quem pintou "O Grito"? | Vincent van Gogh | Gustav Klimt | *Edvard Munch
-Quem pintou "A Noite Estrelada"? | *Vincent van Gogh | Claude Monet | Paul Cézanne
-Qual compositor brasileiro escreveu as "Bachianas Brasileiras"? | Tom Jobim | Carlos Gomes | *Heitor Villa-Lobos
-Quem escreveu "1984"? | Aldous Huxley | Ray Bradbury | *George Orwell
-Quem escreveu "Cem Anos de Solidão"? | Jorge Luis Borges | Mario Vargas Llosa | *Gabriel García Márquez
-Quem é o autor de "O Pequeno Príncipe"? | Júlio Verne | *Antoine de Saint-Exupéry | Victor Hugo
-Quem escreveu "Capitães da Areia"? | Graciliano Ramos | *Jorge Amado | Érico Veríssimo
-Qual ópera de Verdi tem a famosa "Marcha Triunfal"? | La Traviata | Rigoletto | *Aida
-Quem compôs a Nona Sinfonia, com o "Hino à Alegria"? | Wolfgang Mozart | *Ludwig van Beethoven | Johannes Brahms
-Qual pintor espanhol criou "As Meninas"? | *Diego Velázquez | Francisco Goya | El Greco
-Quem esculpiu "O Pensador"? | *Auguste Rodin | Michelangelo | Donatello
-Em que cidade fica o Museu do Prado? | Barcelona | Lisboa | *Madri
-Quem escreveu "A Divina Comédia"? | *Dante Alighieri | Boccaccio | Petrarca
-Quem escreveu "Frankenstein"? | Emily Brontë | *Mary Shelley | Virginia Woolf
-Qual poeta brasileiro escreveu "Poema de Sete Faces"? | Manuel Bandeira | *Carlos Drummond de Andrade | Vinicius de Moraes
-Quem escreveu "O Cortiço"? | Raul Pompeia | *Aluísio Azevedo | Machado de Assis
-Quem escreveu "Macunaíma"? | *Mário de Andrade | Oswald de Andrade | Monteiro Lobato
-Quem pintou "Abaporu"? | Di Cavalcanti | Cândido Portinari | *Tarsila do Amaral
-Qual banda lançou o álbum "The Dark Side of the Moon"? | Led Zeppelin | *Pink Floyd | Queen
-Quem é conhecido como o "Rei do Baião"? | Jackson do Pandeiro | Dominguinhos | *Luiz Gonzaga
-Em que país foi disputada a primeira Copa do Mundo de futebol, em 1930? | *Uruguai | Brasil | Itália
-Quem fez 13 gols na Copa do Mundo de 1958, um recorde para uma única edição? | Gerd Müller | *Just Fontaine | Pelé
-Qual país sediou a Copa do Mundo de 2010? | Alemanha | *África do Sul | Rússia
-Em qual esporte se disputa a Copa Davis? | Vôlei | *Tênis | Golfe
-Quantos jogadores de cada time ficam em quadra no vôlei? | 5 | *6 | 7
-Qual é a distância oficial de uma maratona? | 21 km | *42,195 km | 50 km
-Qual cidade sediou os Jogos Olímpicos de 2000? | Pequim | Atenas | *Sydney
-Quem criou o sistema operacional Linux? | Bill Gates | Dennis Ritchie | *Linus Torvalds
-Em que ano foi lançado o primeiro iPhone? | 2005 | *2007 | 2010
-Qual linguagem é usada para estruturar páginas da web? | *HTML | SQL | Python
-O que significa a sigla CPU? | Placa de vídeo | Memória RAM | *Unidade Central de Processamento
-Quem inventou a World Wide Web? | *Tim Berners-Lee | Vint Cerf | Steve Jobs
-Quanto é 2 elevado a 10? | 512 | *1024 | 2048
-Qual é o próximo número primo depois de 23? | 25 | 27 | *29
-Quanto vale a soma dos ângulos internos de um hexágono? | 540° | *720° | 900°
-Quanto é 7! dividido por 5!? | 35 | *42 | 49
-Qual é a área de um círculo de raio 3? | 3π | 6π | *9π
-Qual é a capital de Santa Catarina? | *Florianópolis | Blumenau | Joinville
-Qual é a capital do Acre? | *Rio Branco | Boa Vista | Porto Velho
-Qual é a capital do Tocantins? | Araguaína | Gurupi | *Palmas
-Qual é o bioma predominante em Goiás? | Caatinga | *Cerrado | Pampa
-Qual rio corta a cidade de São Paulo? | Paraná | Iguaçu | *Tietê
-O ponto extremo norte do Brasil, o Monte Caburaí, fica em qual estado? | *Roraima | Amazonas | Amapá
-Qual é o menor estado brasileiro em área? | Rio de Janeiro | *Sergipe | Alagoas
-Em que ano foi lançado o Plano Real? | 1990 | *1994 | 1999
-Quem foi o primeiro presidente eleito pelo voto direto depois da ditadura militar? | José Sarney | *Fernando Collor | Itamar Franco
-Em que ano foi promulgada a atual Constituição brasileira? | 1985 | *1988 | 1991
-Quem foi o primeiro presidente do Brasil? | *Deodoro da Fonseca | Floriano Peixoto | Campos Sales
-Qual é o animal que simboliza a organização WWF? | Tigre | Elefante | *Panda-gigante
-Qual é o maior felino do mundo? | Leão | *Tigre | Onça-pintada
-Qual ave que não voa é símbolo da Nova Zelândia? | Emu | Avestruz | *Kiwi
-Qual é o maior réptil vivo do mundo? | Dragão-de-komodo | *Crocodilo-de-água-salgada | Anaconda
-Qual ave é a mais rápida em mergulho? | Albatroz | *Falcão-peregrino | Águia-real
-Qual mamífero bota ovos? | Canguru | Tatu | *Ornitorrinco
-Qual é o idioma mais falado do mundo, somando nativos e não nativos? | Mandarim | *Inglês | Espanhol
-Qual país é o maior produtor de café do mundo? | Colômbia | Vietnã | *Brasil
-Qual país é a origem da tequila? | *México | Cuba | Peru
-Qual é a moeda oficial da Suíça? | Coroa | *Franco suíço | Euro
-Qual é a capital da Dinamarca? | Oslo | *Copenhague | Estocolmo
-Qual é a língua oficial da Áustria? | *Alemão | Tcheco | Húngaro
-Qual é a capital do Peru? | *Lima | La Paz | Quito
-Qual é a capital da Polônia? | Praga | Cracóvia | *Varsóvia
-Quem pintou "O Nascimento de Vênus"? | *Sandro Botticelli | Rafael | Ticiano
-Qual elemento é essencial para a fotossíntese e é absorvido pelas plantas do ar? | Nitrogênio | Hélio | *Dióxido de carbono
-Qual é a capital da Tailândia? | Manila | Hanói | *Bangkok
-Qual é o rio mais extenso do Brasil, inteiramente dentro do país? | *São Francisco | Tocantins | Paraná
-Qual cantor brasileiro é autor de "Águas de Março"? | Caetano Veloso | *Tom Jobim | Chico Buarque
+# Formato:  Categoria | Nível | Pergunta | resposta 1 | resposta 2 | resposta 3   (a resposta certa começa com *)
+# Níveis: facil, medio, dificil, porracid (o "Porra Cid", o mais difícil de todos).
+# As categorias são livres: crie quantas quiser, é só escrever o nome. O jogo lista tudo no menu do painel.
+# Linhas começadas com # são ignoradas.
+
+# ---- Geografia ----
+Geografia | facil | Em qual país fica Machu Picchu? | Equador | *Peru | Bolívia
+Geografia | facil | Qual é a capital do Peru? | La Paz | *Lima | Quito
+Geografia | facil | Qual é o maior continente do mundo? | África | América | *Ásia
+Geografia | facil | Qual é a capital da França? | Marselha | *Paris | Lyon
+Geografia | facil | Qual é a capital da Itália? | Milão | *Roma | Veneza
+Geografia | facil | Qual oceano banha a costa leste do Brasil? | Pacífico | Índico | *Atlântico
+Geografia | facil | Qual é o maior país do mundo em área? | *Rússia | China | Canadá
+Geografia | facil | Em qual cidade fica a Torre Eiffel? | Londres | Roma | *Paris
+Geografia | medio | Qual é a capital da Mongólia? | Pyongyang | Astana | *Ulan Bator
+Geografia | medio | Qual é o ponto mais alto da África? | Monte Quênia | Monte Stanley | *Monte Quilimanjaro
+Geografia | medio | Qual é a capital da Nigéria? | Lagos | Kano | *Abuja
+Geografia | medio | Qual é a capital do Marrocos? | *Rabat | Casablanca | Marrakech
+Geografia | medio | Qual rio passa por Budapeste? | Reno | Elba | *Danúbio
+Geografia | medio | Qual é a capital da Suíça? | Zurique | Genebra | *Berna
+Geografia | medio | Qual é a capital do Vietnã? | *Hanói | Da Nang | Ho Chi Minh
+Geografia | medio | Qual destes países não tem saída para o mar? | Chile | Uruguai | *Bolívia
+Geografia | medio | Qual é a capital da Dinamarca? | *Copenhague | Estocolmo | Oslo
+Geografia | medio | Qual é a capital da Polônia? | Cracóvia | *Varsóvia | Praga
+Geografia | medio | Qual é a capital da Tailândia? | Hanói | Manila | *Bangkok
+Geografia | medio | Qual é o ponto mais baixo da superfície terrestre em terra firme? | Lago Titicaca | *Mar Morto | Vale da Morte
+Geografia | medio | Qual é o rio mais longo da Ásia? | Rio Amarelo | *Yangtzé | Mekong
+Geografia | dificil | Qual país tem o maior número de ilhas do mundo? | Indonésia | *Suécia | Filipinas
+Geografia | dificil | Qual é o menor país da América do Sul em área? | Uruguai | *Suriname | Guiana
+Geografia | dificil | Entre quais países fica o Lago Titicaca? | *Peru e Bolívia | Equador e Colômbia | Chile e Argentina
+Geografia | dificil | Qual é o maior país da América Central em área? | *Nicarágua | Honduras | Costa Rica
+Geografia | dificil | Qual estreito liga o Mar Negro ao Mar de Mármara? | *Bósforo | Dardanelos | Gibraltar
+Geografia | dificil | Qual é a ilha mais populosa do mundo? | *Java | Grã-Bretanha | Honshu
+Geografia | dificil | Em qual país fica a cidade de Timbuktu? | Níger | Chade | *Mali
+Geografia | dificil | Qual é a capital da Etiópia? | Nairóbi | *Adis Abeba | Cartum
+Geografia | dificil | Qual é a capital do Quirguistão? | Duchambé | Taxkent | *Bisqueque
+Geografia | dificil | Qual é a capital do Laos? | *Vienciana | Phnom Penh | Rangum
+Geografia | dificil | Em qual país fica a cidade de Samarcanda? | *Uzbequistão | Turcomenistão | Cazaquistão
+Geografia | dificil | Qual é o maior lago da África? | Lago Malawi | *Lago Vitória | Lago Tanganica
+Geografia | dificil | Qual é o maior país do mundo sem saída para o mar? | Bolívia | Mongólia | *Cazaquistão
+Geografia | porracid | Qual é a capital do Turcomenistão? | Taxkent | Duchambé | *Asgabate
+Geografia | porracid | Qual é a capital da Eritreia? | Mogadíscio | Djibuti | *Asmara
+Geografia | porracid | Qual é a capital de Burkina Faso? | Niamei | *Uagadugu | Bamaco
+Geografia | porracid | Qual é a capital do Malawi? | Blantyre | *Lilongwe | Lusaka
+Geografia | porracid | Com quantos países a Alemanha faz fronteira? | 7 | *9 | 11
+
+# ---- História ----
+História | facil | Em que ano caiu o Muro de Berlim? | 1985 | *1989 | 1991
+História | facil | Qual civilização construiu Machu Picchu? | *Inca | Asteca | Maia
+História | facil | Quem foi o primeiro homem a pisar na Lua? | *Neil Armstrong | Yuri Gagarin | Buzz Aldrin
+História | facil | Qual civilização construiu as pirâmides de Gizé? | *Egípcia | Maia | Romana
+História | facil | Napoleão Bonaparte foi imperador de qual país? | *França | Itália | Espanha
+História | facil | Qual navio afundou em 1912 depois de bater em um iceberg? | Lusitânia | Bismarck | *Titanic
+História | facil | Em que ano terminou a Segunda Guerra Mundial? | 1939 | *1945 | 1950
+História | facil | Qual líder indiano ficou famoso pela resistência não violenta? | *Mahatma Gandhi | Buda | Nehru
+História | medio | Quem foi o primeiro imperador romano? | Júlio César | *Augusto | Nero
+História | medio | Quem liderou a Revolução Cubana ao lado de Che Guevara? | Salvador Allende | Hugo Chávez | *Fidel Castro
+História | medio | Qual rei francês ficou conhecido como "Rei Sol"? | *Luís XIV | Luís XVI | Carlos X
+História | medio | Qual guerra aconteceu na península coreana entre 1950 e 1953? | *Guerra da Coreia | Guerra do Golfo | Guerra do Vietnã
+História | medio | Qual imperador mongol fundou o maior império contíguo da história? | *Gengis Khan | Kublai Khan | Tamerlão
+História | medio | Qual país lançou o primeiro satélite artificial, o Sputnik? | China | Estados Unidos | *União Soviética
+História | medio | Qual faraó teve o túmulo encontrado quase intacto por Howard Carter em 1922? | Quéops | *Tutancâmon | Ramsés II
+História | medio | Qual cidade foi destruída pela erupção do Vesúvio em 79 d.C., junto com Herculano? | Siracusa | *Pompeia | Cartago
+História | medio | Quem escreveu as 95 teses que iniciaram a Reforma Protestante? | Ulrico Zuínglio | *Martinho Lutero | João Calvino
+História | medio | Qual potência concedeu a independência à Índia em 1947? | Portugal | França | *Reino Unido
+História | medio | Em que ano começou a Primeira Guerra Mundial? | 1905 | *1914 | 1920
+História | medio | Qual prisão foi tomada em 14 de julho de 1789, na Revolução Francesa? | Alcatraz | Torre de Londres | *Bastilha
+História | medio | Qual império foi governado por Montezuma? | *Asteca | Maia | Inca
+História | medio | Qual rainha egípcia foi aliada de Júlio César e de Marco Antônio? | Hatshepsut | *Cleópatra | Nefertiti
+História | dificil | Qual batalha de 1066 levou à conquista normanda da Inglaterra? | Crécy | Azincourt | *Hastings
+História | dificil | Qual acordo de 1648 encerrou a Guerra dos Trinta Anos? | *Paz de Vestfália | Tratado de Utrecht | Tratado de Versalhes
+História | dificil | Quem foi o primeiro imperador da China unificada? | Sun Yat-sen | Kublai Khan | *Qin Shi Huang
+História | dificil | Quem foi o último imperador da China? | *Puyi | Guangxu | Xianfeng
+História | dificil | Quantos anos durou a Guerra dos Cem Anos? | 99 | 100 | *116
+História | dificil | Qual era o nome do navio de Colombo que encalhou no Natal de 1492? | *Santa Maria | Pinta | Niña
+História | porracid | Quem foi o último rei de Hanôver? | *Jorge V | Guilherme IV | Ernesto Augusto I
+História | porracid | Quanto durou, aproximadamente, a Guerra Anglo-Zanzibari de 1896, a mais curta da história? | Cerca de 3 dias | Cerca de 2 semanas | *Cerca de 40 minutos
+História | porracid | Qual presidente dos Estados Unidos nunca se casou? | Andrew Jackson | Grover Cleveland | *James Buchanan
+
+# ---- Ciência ----
+Ciência | facil | Qual é a fórmula química do sal de cozinha? | KCl | CaCO3 | *NaCl
+Ciência | facil | Qual planeta é conhecido como o Planeta Vermelho? | Vênus | *Marte | Júpiter
+Ciência | facil | Qual é o satélite natural da Terra? | Titã | Fobos | *Lua
+Ciência | facil | Quantos planetas tem o Sistema Solar? | 7 | *8 | 9
+Ciência | facil | Qual é o maior planeta do Sistema Solar? | Saturno | *Júpiter | Netuno
+Ciência | facil | Qual é a fórmula química da água? | *H2O | O2 | CO2
+Ciência | medio | Qual elemento químico tem o símbolo Pb? | Platina | Prata | *Chumbo
+Ciência | medio | Qual é a unidade de medida da frequência? | *Hertz | Pascal | Joule
+Ciência | medio | Qual organela celular é responsável pela respiração celular? | *Mitocôndria | Ribossomo | Lisossomo
+Ciência | medio | Qual é o pH da água pura a 25 °C? | 0 | *7 | 14
+Ciência | medio | Qual é o gás nobre mais leve? | Neônio | Argônio | *Hélio
+Ciência | medio | Quantos elementos químicos há na tabela periódica atual? | 108 | *118 | 120
+Ciência | medio | Qual lei de Newton fala de ação e reação? | *Terceira Lei | Segunda Lei | Primeira Lei
+Ciência | medio | Em qual camada da atmosfera ocorre a maior parte dos fenômenos do tempo? | *Troposfera | Mesosfera | Estratosfera
+Ciência | medio | O que mede a escala Richter? | A velocidade do vento | *A magnitude de terremotos | A temperatura
+Ciência | medio | Quem criou a teoria da relatividade geral? | *Albert Einstein | Niels Bohr | Isaac Newton
+Ciência | medio | Qual é a estrela mais próxima da Terra depois do Sol? | Sirius | Betelgeuse | *Proxima Centauri
+Ciência | medio | Qual telescópio espacial foi lançado em 1990? | James Webb | Kepler | *Hubble
+Ciência | medio | Qual metal é o melhor condutor de eletricidade? | Ouro | *Prata | Cobre
+Ciência | medio | O que é um ano-luz? | Uma unidade de velocidade | Uma unidade de tempo | *Uma unidade de distância
+Ciência | medio | Qual elemento é essencial para a fotossíntese e é absorvido pelas plantas do ar? | Nitrogênio | *Dióxido de carbono | Hélio
+Ciência | medio | Quanto tempo a luz do Sol leva para chegar à Terra? | Cerca de 1 segundo | Cerca de 1 hora | *Cerca de 8 minutos
+Ciência | medio | Qual é o zero absoluto, em graus Celsius? | *−273,15 | −100 | 0
+Ciência | dificil | Qual cientista formulou as três leis do movimento planetário? | Galileu Galilei | *Johannes Kepler | Nicolau Copérnico
+Ciência | dificil | Qual planeta anão está no cinturão de asteroides? | Éris | *Ceres | Haumea
+Ciência | dificil | Qual cientista descobriu a radioatividade natural em 1896? | Ernest Rutherford | *Henri Becquerel | Marie Curie
+Ciência | dificil | Em quantos kelvins a água ferve ao nível do mar? | 273 | *373 | 473
+Ciência | dificil | Qual é a menor lua de Marte? | Fobos | Io | *Deimos
+Ciência | dificil | Quem descobriu o nêutron, em 1932? | *James Chadwick | Ernest Rutherford | Niels Bohr
+Ciência | dificil | Quanto vale, aproximadamente, o número de Avogadro? | 1,60 × 10⁻¹⁹ | 3,00 × 10⁸ | *6,02 × 10²³
+Ciência | porracid | Qual é o número atômico do ósmio? | 74 | *76 | 78
+Ciência | porracid | Quantos elementos químicos têm nome ligado à vila sueca de Ytterby? | 2 | *4 | 6
+
+# ---- Corpo Humano ----
+Corpo Humano | facil | Qual órgão bombeia o sangue pelo corpo? | *Coração | Pulmão | Fígado
+Corpo Humano | facil | Qual é o maior órgão do corpo humano? | Intestino | *Pele | Fígado
+Corpo Humano | facil | Quantos sentidos clássicos tem o ser humano? | 4 | *5 | 6
+Corpo Humano | facil | Qual órgão protege o cérebro? | Coluna | Costela | *Crânio
+Corpo Humano | medio | Qual é o maior osso do braço? | *Úmero | Ulna | Rádio
+Corpo Humano | medio | Qual hormônio regula o açúcar no sangue? | *Insulina | Tiroxina | Adrenalina
+Corpo Humano | medio | Qual tipo sanguíneo é considerado doador universal? | AB positivo | A negativo | *O negativo
+Corpo Humano | medio | Quais células do sangue combatem infecções? | Plaquetas | Hemácias | *Leucócitos
+Corpo Humano | medio | Qual vitamina previne o escorbuto? | *Vitamina C | Vitamina D | Vitamina B12
+Corpo Humano | medio | Qual é o menor osso do corpo humano? | Bigorna | *Estribo | Martelo
+Corpo Humano | medio | Qual glândula produz a insulina? | Fígado | *Pâncreas | Tireoide
+Corpo Humano | medio | Quantos ossos tem o corpo de um adulto? | 106 | *206 | 306
+Corpo Humano | dificil | Quantos ossos tem a mão humana, contando o punho? | 19 | *27 | 33
+Corpo Humano | dificil | Qual vitamina é essencial para a coagulação do sangue? | Vitamina E | Vitamina A | *Vitamina K
+Corpo Humano | dificil | Quantas vértebras cervicais tem o ser humano? | 5 | *7 | 12
+Corpo Humano | porracid | Qual é o menor músculo do corpo humano? | Masseter | Sartório | *Estapédio
+Corpo Humano | porracid | Qual osso em forma de ferradura fica na região do pescoço, sem se ligar a outro osso? | *Hioide | Esfenoide | Etmoide
+
+# ---- Animais ----
+Animais | facil | Qual é o animal que simboliza a organização WWF? | Tigre | *Panda-gigante | Elefante
+Animais | facil | Qual é o maior felino do mundo? | *Tigre | Leão | Onça-pintada
+Animais | facil | Qual é o animal mais alto do mundo? | *Girafa | Elefante | Avestruz
+Animais | facil | Qual animal produz mel? | Formiga | Vespa | *Abelha
+Animais | facil | Quantas patas tem um inseto? | 4 | *6 | 8
+Animais | facil | Qual animal é conhecido como rei da selva? | Urso | Tigre | *Leão
+Animais | medio | Qual é o animal vivo mais pesado do mundo? | Elefante-africano | *Baleia-azul | Tubarão-baleia
+Animais | medio | Qual ave que não voa é símbolo da Nova Zelândia? | Emu | *Kiwi | Avestruz
+Animais | medio | Qual é o maior réptil vivo do mundo? | Dragão-de-komodo | Anaconda | *Crocodilo-de-água-salgada
+Animais | medio | Qual mamífero bota ovos? | Canguru | *Ornitorrinco | Tatu
+Animais | medio | Qual é o único mamífero capaz de voar de verdade? | Colugo | Esquilo-voador | *Morcego
+Animais | medio | Qual ave consegue voar para trás? | Gavião | *Beija-flor | Pardal
+Animais | medio | Quantas câmaras tem o estômago de uma vaca? | 2 | *4 | 6
+Animais | dificil | Quantos corações tem um polvo? | 1 | 2 | *3
+Animais | dificil | Qual ave é a mais rápida em mergulho? | Albatroz | Águia-real | *Falcão-peregrino
+Animais | dificil | Qual animal tem impressões digitais muito parecidas com as humanas? | *Coala | Gorila | Chimpanzé
+Animais | dificil | Qual destes animais tem sangue azulado, por causa do cobre? | Golfinho | Tubarão | *Polvo
+Animais | porracid | Quantos dentes tem, aproximadamente, a rádula de um caracol de jardim? | 140 | 1.400 | *14.000
+Animais | porracid | Qual é o único marsupial nativo da América do Norte? | *Gambá-da-virgínia | Canguru-vermelho | Coala
+
+# ---- Literatura ----
+Literatura | facil | Quem é o autor de "O Pequeno Príncipe"? | Victor Hugo | *Antoine de Saint-Exupéry | Júlio Verne
+Literatura | facil | Quem escreveu "Harry Potter"? | Stephen King | Suzanne Collins | *J. K. Rowling
+Literatura | facil | Quem criou o Sítio do Picapau Amarelo? | Maurício de Sousa | Ziraldo | *Monteiro Lobato
+Literatura | facil | Quem escreveu "Dom Casmurro"? | Clarice Lispector | Graciliano Ramos | *Machado de Assis
+Literatura | facil | Quem escreveu "Romeu e Julieta"? | Molière | Charles Dickens | *William Shakespeare
+Literatura | medio | Quem escreveu "Dom Quixote"? | Luís de Camões | *Miguel de Cervantes | Gil Vicente
+Literatura | medio | Quem escreveu "Os Lusíadas"? | *Luís de Camões | Eça de Queirós | Fernando Pessoa
+Literatura | medio | Quem escreveu "1984"? | Aldous Huxley | *George Orwell | Ray Bradbury
+Literatura | medio | Quem escreveu "Cem Anos de Solidão"? | Mario Vargas Llosa | *Gabriel García Márquez | Jorge Luis Borges
+Literatura | medio | Quem escreveu "Capitães da Areia"? | Érico Veríssimo | *Jorge Amado | Graciliano Ramos
+Literatura | medio | Quem escreveu "A Divina Comédia"? | Boccaccio | *Dante Alighieri | Petrarca
+Literatura | medio | Quem escreveu "Frankenstein"? | *Mary Shelley | Virginia Woolf | Emily Brontë
+Literatura | medio | Quem escreveu "O Cortiço"? | Raul Pompeia | Machado de Assis | *Aluísio Azevedo
+Literatura | medio | Quem escreveu "A Metamorfose"? | *Franz Kafka | Albert Camus | Thomas Mann
+Literatura | medio | Quem escreveu "Ensaio sobre a Cegueira"? | Eça de Queirós | *José Saramago | Fernando Pessoa
+Literatura | dificil | Qual poeta brasileiro escreveu "Poema de Sete Faces"? | Manuel Bandeira | *Carlos Drummond de Andrade | Vinicius de Moraes
+Literatura | dificil | Quem escreveu "Macunaíma"? | Oswald de Andrade | Monteiro Lobato | *Mário de Andrade
+Literatura | dificil | Quem escreveu "Ulisses", de 1922? | Samuel Beckett | Virginia Woolf | *James Joyce
+Literatura | dificil | Quem escreveu "A Hora da Estrela"? | *Clarice Lispector | Cecília Meireles | Lygia Fagundes Telles
+Literatura | dificil | Quem escreveu "Em Busca do Tempo Perdido"? | Gustave Flaubert | *Marcel Proust | Victor Hugo
+Literatura | dificil | Quem escreveu "Pedro Páramo"? | *Juan Rulfo | Jorge Luis Borges | Octavio Paz
+Literatura | porracid | Qual é o nome do narrador de "Moby Dick"? | *Ismael | Ahab | Queequeg
+Literatura | porracid | Em que ano foi publicado "Dom Casmurro"? | 1881 | *1899 | 1908
+
+# ---- Arte e Música ----
+Arte e Música | facil | Quem pintou "A Noite Estrelada"? | Claude Monet | Paul Cézanne | *Vincent van Gogh
+Arte e Música | facil | Quantas cordas tem um violão tradicional? | 4 | *6 | 8
+Arte e Música | facil | Quem pintou a Mona Lisa? | Michelangelo | Rafael | *Leonardo da Vinci
+Arte e Música | facil | Qual instrumento tem teclas brancas e pretas? | Violino | *Piano | Flauta
+Arte e Música | medio | Quem pintou "O Grito"? | Vincent van Gogh | *Edvard Munch | Gustav Klimt
+Arte e Música | medio | Quem compôs a Nona Sinfonia, com o "Hino à Alegria"? | Johannes Brahms | *Ludwig van Beethoven | Wolfgang Mozart
+Arte e Música | medio | Quem esculpiu "O Pensador"? | Michelangelo | Donatello | *Auguste Rodin
+Arte e Música | medio | Quem pintou "Abaporu"? | Di Cavalcanti | *Tarsila do Amaral | Cândido Portinari
+Arte e Música | medio | Qual banda lançou o álbum "The Dark Side of the Moon"? | Queen | *Pink Floyd | Led Zeppelin
+Arte e Música | medio | Quem é conhecido como o "Rei do Baião"? | *Luiz Gonzaga | Dominguinhos | Jackson do Pandeiro
+Arte e Música | medio | Qual cantor brasileiro é autor de "Águas de Março"? | *Tom Jobim | Caetano Veloso | Chico Buarque
+Arte e Música | medio | Quantas sinfonias Beethoven compôs? | 7 | *9 | 12
+Arte e Música | medio | Quem compôs "Bolero"? | Claude Debussy | Erik Satie | *Maurice Ravel
+Arte e Música | dificil | Qual compositor brasileiro escreveu as "Bachianas Brasileiras"? | *Heitor Villa-Lobos | Carlos Gomes | Tom Jobim
+Arte e Música | dificil | Qual ópera de Verdi tem a famosa "Marcha Triunfal"? | *Aida | Rigoletto | La Traviata
+Arte e Música | dificil | Qual pintor espanhol criou "As Meninas"? | Francisco Goya | *Diego Velázquez | El Greco
+Arte e Música | dificil | Em que cidade fica o Museu do Prado? | Barcelona | *Madri | Lisboa
+Arte e Música | dificil | Quem pintou "O Nascimento de Vênus"? | Rafael | *Sandro Botticelli | Ticiano
+Arte e Música | dificil | Qual pintor holandês criou "A Moça com Brinco de Pérola"? | Frans Hals | *Johannes Vermeer | Rembrandt
+Arte e Música | dificil | Quem compôs "O Lago dos Cisnes"? | Stravinsky | *Tchaikovsky | Rachmaninoff
+Arte e Música | dificil | Quem pintou "O Jardim das Delícias Terrenas"? | Pieter Bruegel | Albrecht Dürer | *Hieronymus Bosch
+Arte e Música | porracid | Qual foi o álbum de estreia dos Beatles, de 1963? | Revolver | Abbey Road | *Please Please Me
+Arte e Música | porracid | Em que ano nasceu Mozart? | 1685 | *1756 | 1770
+Arte e Música | porracid | Quem compôs "Carmina Burana"? | Richard Strauss | *Carl Orff | Gustav Mahler
+
+# ---- Esportes ----
+Esportes | facil | Qual país sediou a Copa do Mundo de 2010? | Alemanha | *África do Sul | Rússia
+Esportes | facil | Quantos jogadores de um time de futebol ficam em campo? | 10 | *11 | 12
+Esportes | facil | Quantos anéis tem o símbolo olímpico? | 4 | *5 | 6
+Esportes | facil | Qual país inventou o judô? | *Japão | Coreia do Sul | China
+Esportes | facil | Qual seleção tem mais títulos da Copa do Mundo masculina? | Alemanha | Itália | *Brasil
+Esportes | medio | Em que país foi disputada a primeira Copa do Mundo de futebol, em 1930? | Brasil | Itália | *Uruguai
+Esportes | medio | Em qual esporte se disputa a Copa Davis? | Vôlei | *Tênis | Golfe
+Esportes | medio | Quantos jogadores de cada time ficam em quadra no vôlei? | 5 | *6 | 7
+Esportes | medio | Qual é a distância oficial de uma maratona? | 21 km | *42,195 km | 50 km
+Esportes | medio | Qual cidade sediou os Jogos Olímpicos de 2000? | Pequim | Atenas | *Sydney
+Esportes | medio | Qual esporte usa a expressão "birdie"? | Tênis | *Golfe | Boliche
+Esportes | medio | Qual é o comprimento de uma piscina olímpica? | 25 metros | *50 metros | 100 metros
+Esportes | dificil | Quem fez 13 gols na Copa do Mundo de 1958, um recorde para uma única edição? | Gerd Müller | Pelé | *Just Fontaine
+Esportes | dificil | Quantos jogadores de cada time ficam em campo no rúgbi union? | 11 | 13 | *15
+Esportes | dificil | Em que ano foram disputados os primeiros Jogos Olímpicos da era moderna? | 1888 | *1896 | 1900
+Esportes | porracid | Qual país sediou a primeira Copa do Mundo de futebol feminino, em 1991? | Suécia | *China | Estados Unidos
+Esportes | porracid | Quem venceu a maratona dos primeiros Jogos Olímpicos modernos, em 1896? | *Spyridon Louis | Abebe Bikila | Emil Zátopek
+
+# ---- Tecnologia ----
+Tecnologia | facil | Qual linguagem é usada para estruturar páginas da web? | *HTML | SQL | Python
+Tecnologia | facil | O que significa a sigla CPU? | Placa de vídeo | *Unidade Central de Processamento | Memória RAM
+Tecnologia | facil | O que significa "www" em um endereço de site? | *World Wide Web | World Web Window | Web Wide World
+Tecnologia | facil | Qual empresa criou o iPhone? | Samsung | *Apple | Nokia
+Tecnologia | facil | Qual destes é uma linguagem de programação? | Excel | *Python | Photoshop
+Tecnologia | medio | Quem criou o sistema operacional Linux? | Dennis Ritchie | *Linus Torvalds | Bill Gates
+Tecnologia | medio | Em que ano foi lançado o primeiro iPhone? | 2005 | *2007 | 2010
+Tecnologia | medio | Quem inventou a World Wide Web? | *Tim Berners-Lee | Steve Jobs | Vint Cerf
+Tecnologia | medio | Quem é considerada a primeira programadora da história? | Margaret Hamilton | *Ada Lovelace | Grace Hopper
+Tecnologia | medio | Em que ano foi fundado o Google? | 1994 | *1998 | 2004
+Tecnologia | medio | O que significa a sigla HTTP? | High Tech Transfer Program | *HyperText Transfer Protocol | Hyper Terminal Text Process
+Tecnologia | dificil | Qual foi o primeiro navegador gráfico popular, lançado em 1993? | Internet Explorer | *Mosaic | Netscape
+Tecnologia | dificil | Quantos bytes tem um kibibyte (KiB)? | 1000 | *1024 | 1048
+Tecnologia | porracid | Em que ano foi enviado o primeiro e-mail em rede, por Ray Tomlinson? | 1965 | *1971 | 1983
+Tecnologia | porracid | Como ficou conhecido o primeiro grande worm de internet, de 1988? | Melissa | ILOVEYOU | *Morris
+
+# ---- Matemática ----
+Matemática | facil | Quanto é 7 vezes 8? | 54 | *56 | 64
+Matemática | facil | Quantos lados tem um hexágono? | 5 | *6 | 8
+Matemática | facil | Quanto é 100 dividido por 4? | 20 | *25 | 40
+Matemática | facil | Qual é o dobro de 45? | 80 | *90 | 95
+Matemática | medio | Quanto é 2 elevado a 10? | 512 | *1024 | 2048
+Matemática | medio | Qual é o próximo número primo depois de 23? | 25 | 27 | *29
+Matemática | medio | Qual é a área de um círculo de raio 3? | 3π | 6π | *9π
+Matemática | medio | Quanto é 17 ao quadrado? | 279 | *289 | 299
+Matemática | medio | Qual é a soma dos números de 1 a 100? | 5000 | *5050 | 5500
+Matemática | medio | Quanto é 2 elevado a 8? | 128 | *256 | 512
+Matemática | dificil | Quanto vale a soma dos ângulos internos de um hexágono? | 540° | *720° | 900°
+Matemática | dificil | Quanto é 7! dividido por 5!? | 35 | *42 | 49
+Matemática | dificil | Quanto é 0! (zero fatorial)? | 0 | Indefinido | *1
+Matemática | dificil | Quantas diagonais tem um decágono? | 30 | *35 | 45
+Matemática | porracid | Quantos quadrados, de todos os tamanhos, existem em um tabuleiro de xadrez 8×8? | 64 | 128 | *204
+Matemática | porracid | Qual é a soma de todos os pontos de um jogo de dominó duplo-seis completo? | 144 | *168 | 196
+Matemática | porracid | Quantos zeros tem um googol? | 10 | *100 | 1.000
+
+# ---- Brasil ----
+Brasil | facil | Qual é o maior estado brasileiro em área? | *Amazonas | Pará | Mato Grosso
+Brasil | facil | Em que ano Pedro Álvares Cabral chegou ao Brasil? | 1492 | *1500 | 1530
+Brasil | facil | Qual é a capital de Santa Catarina? | Blumenau | Joinville | *Florianópolis
+Brasil | facil | Qual é a capital do Brasil? | São Paulo | Rio de Janeiro | *Brasília
+Brasil | facil | Qual é o maior rio do Brasil? | São Francisco | Paraná | *Amazonas
+Brasil | facil | Qual é a cidade mais populosa do Brasil? | *São Paulo | Salvador | Rio de Janeiro
+Brasil | facil | Quantos estados tem o Brasil, sem contar o Distrito Federal? | 25 | *26 | 27
+Brasil | facil | O acarajé é um prato típico de qual estado? | Pará | Minas Gerais | *Bahia
+Brasil | medio | Em que ano foi assinada a Lei Áurea? | 1871 | 1885 | *1888
+Brasil | medio | Qual líder da Inconfidência Mineira foi executado em 1792? | Cipriano Barata | Frei Caneca | *Tiradentes
+Brasil | medio | Qual presidente do Brasil inaugurou Brasília em 1960? | *Juscelino Kubitschek | Getúlio Vargas | Jânio Quadros
+Brasil | medio | Qual é a capital do Acre? | *Rio Branco | Boa Vista | Porto Velho
+Brasil | medio | Qual é a capital do Tocantins? | Araguaína | Gurupi | *Palmas
+Brasil | medio | Qual é o bioma predominante em Goiás? | Caatinga | *Cerrado | Pampa
+Brasil | medio | Qual rio corta a cidade de São Paulo? | *Tietê | Paraná | Iguaçu
+Brasil | medio | Qual é o menor estado brasileiro em área? | Rio de Janeiro | Alagoas | *Sergipe
+Brasil | medio | Em que ano foi lançado o Plano Real? | 1990 | *1994 | 1999
+Brasil | medio | Quem foi o primeiro presidente eleito pelo voto direto depois da ditadura militar? | *Fernando Collor | José Sarney | Itamar Franco
+Brasil | medio | Em que ano foi promulgada a atual Constituição brasileira? | 1985 | *1988 | 1991
+Brasil | medio | Quem foi o primeiro presidente do Brasil? | Campos Sales | *Deodoro da Fonseca | Floriano Peixoto
+Brasil | medio | Qual é a capital de Mato Grosso do Sul? | *Campo Grande | Cuiabá | Dourados
+Brasil | medio | Qual é a capital do Amapá? | *Macapá | Belém | Boa Vista
+Brasil | medio | Qual foi a primeira capital do Brasil? | Rio de Janeiro | *Salvador | Recife
+Brasil | dificil | Em que ano Santos Dumont voou com o 14-Bis em Paris? | 1901 | *1906 | 1914
+Brasil | dificil | O ponto extremo norte do Brasil, o Monte Caburaí, fica em qual estado? | Amapá | Amazonas | *Roraima
+Brasil | dificil | Qual é o rio mais extenso do Brasil, inteiramente dentro do país? | Tocantins | Paraná | *São Francisco
+Brasil | dificil | Quem escreveu a letra do Hino Nacional Brasileiro? | *Joaquim Osório Duque Estrada | Castro Alves | Francisco Manuel da Silva
+Brasil | dificil | Qual capital de estado brasileiro é cortada pela Linha do Equador? | Belém | Manaus | *Macapá
+Brasil | dificil | Em que ano o Brasil declarou guerra às potências do Eixo? | 1939 | *1942 | 1945
+Brasil | porracid | Qual foi o primeiro presidente do Brasil a morrer durante o mandato? | Floriano Peixoto | *Afonso Pena | Rodrigues Alves
+Brasil | porracid | Qual foi o primeiro satélite artificial brasileiro? | *SCD-1 | Amazonia-1 | CBERS-1
+Brasil | porracid | Com quantos estados brasileiros o Paraguai faz fronteira? | *2 | 3 | 4
+Brasil | porracid | Em que ano foi fundada a cidade de São Paulo? | 1500 | *1554 | 1565
+Brasil | porracid | Quem desenhou a bandeira republicana do Brasil, de 1889? | Pedro Américo | *Décio Villares | Jean-Baptiste Debret
+
+# ---- Cultura Geral ----
+Cultura Geral | facil | Qual é a moeda do Brasil? | *Real | Peso | Dólar
+Cultura Geral | facil | Quantos dias tem um ano bissexto? | 364 | 365 | *366
+Cultura Geral | facil | Quantas cores tem o arco-íris? | 6 | *7 | 8
+Cultura Geral | facil | Qual bebida alcoólica brasileira é feita da cana-de-açúcar? | *Cachaça | Tequila | Saquê
+Cultura Geral | medio | Qual país é o maior produtor de café do mundo? | Vietnã | Colômbia | *Brasil
+Cultura Geral | medio | Qual país é a origem da tequila? | Peru | Cuba | *México
+Cultura Geral | medio | Qual é a moeda oficial da Suíça? | Coroa | *Franco suíço | Euro
+Cultura Geral | medio | Qual é a língua oficial da Áustria? | Tcheco | *Alemão | Húngaro
+Cultura Geral | medio | Qual é a moeda do Reino Unido? | Euro | *Libra esterlina | Franco
+Cultura Geral | medio | Qual é a moeda da Índia? | Dinar | *Rupia | Iene
+Cultura Geral | dificil | Qual é o idioma mais falado do mundo, somando nativos e não nativos? | Mandarim | *Inglês | Espanhol
+Cultura Geral | dificil | Qual é o maior produtor mundial de laranja? | Índia | Estados Unidos | *Brasil
+Cultura Geral | dificil | Qual é o único país do mundo cuja bandeira nacional não é retangular nem quadrada? | Vaticano | Suíça | *Nepal
+Cultura Geral | porracid | Qual alfabeto do mundo tem mais letras? | Cirílico | Árabe | *Khmer
+Cultura Geral | porracid | Quantos jurados formam o Conselho de Sentença no tribunal do júri brasileiro? | *7 | 9 | 12
