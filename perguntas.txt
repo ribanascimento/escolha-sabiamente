@@ -1,0 +1,13 @@
+# Escolha Sabiamente — perguntas
+# Formato: Pergunta | resposta 1 | resposta 2 | resposta 3  (a correta começa com *)
+Qual é o maior planeta do Sistema Solar? | *Júpiter | Saturno | Netuno
+Qual é o maior rio do Brasil? | São Francisco | *Amazonas | Paraná
+Em que continente fica o Egito? | Ásia | Europa | *África
+Quantos segundos tem um minuto? | 30 | *60 | 100
+Qual é o animal terrestre mais rápido do mundo? | *Guepardo | Leão | Cavalo
+Quem escreveu o livro "Dom Casmurro"? | José de Alencar | *Machado de Assis | Monteiro Lobato
+Qual é o símbolo químico do ouro? | Ag | Fe | *Au
+Qual país tem o formato de uma bota? | *Itália | França | Espanha
+Quantos ossos tem o corpo de um adulto? | 106 | *206 | 306
+Qual é a capital da Argentina? | Montevidéu | Santiago | *Buenos Aires
+ 
