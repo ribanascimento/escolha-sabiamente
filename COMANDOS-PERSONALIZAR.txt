@@ -1,0 +1,149 @@
+TENTACID — COMANDOS DE PERSONALIZAÇÃO (só subs)
+Digite no chat: #nome   (maiúscula ou minúscula, com ou sem acento)
+Cada parte guarda um item por vez. Para tirar: #sem<item>  (ex.: #semoculos).  #limpar tira os extras, #aleatorio sorteia um visual novo.
+
+== CABEÇA (chapéus e afins) ==
+  #bone   → Boné
+  #cartola   → Cartola
+  #gorro  #touca   → Gorro
+  #coroa   → Coroa
+  #capacete   → Capacete
+  #fone  #fones  #headphone   → Fones
+  #gato  #orelhas  #orelhadegato  #orelhasdegato   → Orelhas de gato
+  #diabo  #chifre  #chifres   → Chifres
+  #anjo  #aureola   → Auréola
+  #bruxa  #chapeudebruxa   → Chapéu de bruxa
+  #cowboy  #chapeudecowboy   → Chapéu de cowboy
+  #chef  #cozinheiro   → Chapéu de chef
+  #natal  #papainoel  #gorrodenatal   → Gorro de Natal
+  #tiara   → Tiara
+  #festa  #chapeudefesta   → Chapéu de festa
+  #boina   → Boina
+  #palha  #chapeudepalha   → Chapéu de palha
+  #pirata  #chapeudepirata   → Chapéu de pirata
+  #bandana   → Bandana
+
+== ROSTO E PESCOÇO ==
+  #oculos  #oculosredondo   → Óculos redondo
+  #solar  #oculosdesol  #oculosescuro   → Óculos escuro
+  #mascara   → Máscara
+  #bigode   → Bigode
+  #borboleta  #gravataborboleta   → Gravata borboleta
+  #cachecol   → Cachecol
+  #colar   → Colar dourado
+  #capa   → Capa
+  #gravata   → Gravata
+  #oculos3d   → Óculos 3D
+  #monoculo   → Monóculo
+  #oculoscoracao   → Óculos coração
+  #barba   → Barba
+  #bigodefrances   → Bigode francês
+  #heroi  #mascaraheroi  #mascaradeheroi   → Máscara de herói
+  #palhaco  #narizdepalhaco   → Nariz de palhaço
+  #medalha   → Medalha
+  #havaiano  #colarhavaiano   → Colar havaiano
+  #lenco   → Lenço
+  #suspensorio   → Suspensório
+
+== DETALHES DO ROSTO ==
+  #brinco   → Brinco
+  #piercing   → Piercing
+  #tatuagem   → Tatuagem rosto
+  #bochechas   → Bochechas
+  #cicatriz   → Cicatriz
+  #sardas   → Sardas
+  #lagrima   → Lágrima
+  #estrelanorosto   → Estrela no rosto
+  #batom   → Batom
+  #olhoroxo   → Olho roxo
+  #guerra  #pinturadeguerra   → Pintura de guerra
+  #curativo   → Curativo
+  #coracaonabochecha   → Coração na bochecha
+  #suor   → Suor
+
+== ITENS DE MÃO ==
+  #mochila   → Mochila
+  #asas  #asinhas   → Asinhas
+  #violao   → Violão
+  #balao   → Balão
+  #bandeira  #bandeirinha   → Bandeirinha
+  #skate   → Skate
+  #slime  #petslime   → Pet slime
+  #guardachuva   → Guarda-chuva
+  #estrelaflutuante   → Estrela flutuante
+  #espada   → Espada
+  #trofeu   → Troféu
+  #sorvete   → Sorvete
+  #pizza   → Pizza
+  #microfone   → Microfone
+  #pipoca   → Pipoca
+  #maca   → Maçã
+  #controle  #videogame   → Controle
+
+== EFEITOS ==
+  #brilhos   → Brilhos
+  #coracoes   → Corações
+  #notas  #notasmusicais   → Notas musicais
+  #chuva  #nuvem  #nuvemdechuva   → Nuvem de chuva
+  #fogo  #chamas   → Chamas nos pés
+  #aura   → Aura dourada
+  #tatuagemnobraco   → Tatuagem no braço
+  #estrelanopeito   → Estrela no peito
+  #raios   → Raios
+  #neve   → Neve
+  #fantasma  #fantasminha   → Fantasminha
+  #grana  #dinheiro   → Dinheiro
+  #zzz  #sono   → Zzz
+  #bravo  #raiva   → Raiva
+  #arcoiris   → Arco-íris
+
+== CABELO (estilo) ==
+  #curto  #cabelocurto   → Curto preto
+  #longo  #cabelolongo   → Longo castanho
+  #espetado  #cabeloespetado   → Espetado loiro
+  #afro  #blackpower  #cabeloafro  #cabeloblackpower   → Black power
+  #moicano  #cabelomoicano   → Moicano azul
+  #coque  #cabelocoque   → Coque rosa
+  #rabo  #cabelorabo  #rabodecavalo  #cabelorabodecavalo   → Rabo ruivo
+  #bob  #chanel  #cabelobob  #cabelochanel   → Chanel verde
+  #topete  #cabelotopete   → Topete branco
+  #chiquinha  #mariachiquinha  #cabelochiquinha  #cabelomariachiquinha   → Maria-chiquinha
+  #tranca  #cabelotranca   → Trança
+  #cacheado  #cabelocacheado   → Cacheado
+  #raspado  #cabeloraspado   → Raspado
+  #mullet  #cabelomullet   → Mullet
+
+== CAMISA (estampas) ==
+  #camisavermelha   → Vermelha
+  #camisaazul   → Azul
+  #camisaverde   → Verde
+  #camisaamarela   → Amarela
+  #camisaroxa   → Roxa
+  #camisalaranja   → Laranja
+  #camisabranca   → Branca
+  #camisapreta   → Preta
+  #listrada  #camisalistrada   → Listrada
+  #xadrez  #camisaxadrez   → Xadrez
+  #poa  #camisapoa   → Poá
+  #camisacoracao   → Coração
+  #camisaraio   → Raio
+  #carinha  #camisacarinha   → Carinha
+
+== CALÇA / BERMUDA / SAIA ==
+  #jeans  #calcajeans   → Jeans
+  #saiarosa   → Saia rosa
+  #saiaxadrez   → Saia xadrez
+  #shorts  #bermuda  #bermudajeans   → Bermuda jeans
+  #bermudapreta   → Bermuda preta
+  #bermudafloral   → Bermuda floral
+  #saiaazul   → Saia azul
+  #saiapreta   → Saia preta
+
+== CORES (qualquer uma, masculino ou feminino) ==
+  vermelho, azul, verde, amarelo, roxo, laranja, branco, preto, rosa, cinza, marrom, dourado, ciano, lilas, bege, vinho, marinho, turquesa, salmao, limao, prata, azulclaro, verdeescuro, pink, goiaba, ouro, cobre, grafite
+
+  #camisa<cor>   #calca<cor>   #saia<cor>   #bermuda<cor>   #tenis<cor>   #sapato<cor>   #cabelo<cor>   #pele<cor>
+  Exemplos: #camisavermelha  #cabelorosa  #tenisazul  #peleverde  #saiaroxa  #bermudapreta
+  Peles naturais: #peleclara #pelebege #peleparda #pelemorena #pelemarrom #peleescura
+
+Os códigos antigos (#A1D6F8B1) continuam funcionando.

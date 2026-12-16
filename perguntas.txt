@@ -6,57 +6,59 @@
 
 # ---- Geografia ----
 Geografia | facil | Em qual país fica Machu Picchu? | Equador | *Peru | Bolívia
-Geografia | facil | Qual é a capital do Peru? | La Paz | *Lima | Quito
 Geografia | facil | Qual é o maior continente do mundo? | África | América | *Ásia
 Geografia | facil | Qual é a capital da França? | Marselha | *Paris | Lyon
-Geografia | facil | Qual é a capital da Itália? | Milão | *Roma | Veneza
 Geografia | facil | Qual oceano banha a costa leste do Brasil? | Pacífico | Índico | *Atlântico
 Geografia | facil | Qual é o maior país do mundo em área? | *Rússia | China | Canadá
 Geografia | facil | Em qual cidade fica a Torre Eiffel? | Londres | Roma | *Paris
-Geografia | facil | Qual é a capital da Espanha? | *Madri | Sevilha | Barcelona
-Geografia | facil | Qual é a capital da Alemanha? | Hamburgo | *Berlim | Munique
-Geografia | facil | Qual é a capital de Portugal? | Coimbra | Porto | *Lisboa
 Geografia | facil | Qual é a capital da Argentina? | Córdoba | *Buenos Aires | Rosário
 Geografia | facil | Qual é a capital do Japão? | Quioto | Osaka | *Tóquio
-Geografia | facil | Qual é a capital do Canadá? | Vancouver | *Ottawa | Toronto
 Geografia | facil | Qual é o maior oceano do planeta? | Atlântico | Índico | *Pacífico
 Geografia | facil | Qual é o deserto mais famoso da África? | *Saara | Gobi | Atacama
 Geografia | facil | Qual país tem o formato de uma bota? | Espanha | *Itália | Grécia
 Geografia | facil | Qual é o rio mais caudaloso do mundo? | Nilo | *Amazonas | Mississippi
 Geografia | facil | Qual é a capital dos Estados Unidos? | Nova York | *Washington D.C. | Los Angeles
 Geografia | facil | Em qual continente fica o Egito? | Ásia | Europa | *África
-Geografia | facil | Qual é a capital do México? | Guadalajara | Cancún | *Cidade do México
-Geografia | facil | Qual é a capital do Chile? | Valparaíso | *Santiago | Lima
 Geografia | facil | Qual é o menor continente do mundo? | *Oceania | Antártida | Europa
 Geografia | facil | Qual é o maior país da América do Sul? | Peru | *Brasil | Argentina
-Geografia | medio | Qual é a capital da Mongólia? | Pyongyang | Astana | *Ulan Bator
+Geografia | facil | Em qual cidade fica o Cristo Redentor? | *Rio de Janeiro | Salvador | São Paulo
+Geografia | facil | Em qual cidade fica a Estátua da Liberdade? | Boston | *Nova York | Washington D.C.
+Geografia | facil | Em qual cidade fica o Big Ben? | Edimburgo | Manchester | *Londres
+Geografia | facil | Em qual cidade fica o Coliseu? | Milão | *Roma | Florença
+Geografia | facil | Em qual cidade fica a Sagrada Família? | Valência | Madri | *Barcelona
+Geografia | facil | Em qual cidade fica a Ópera de Sydney? | Auckland | *Sydney | Melbourne
+Geografia | facil | Em qual cidade fica o Burj Khalifa, o prédio mais alto do mundo? | Doha | Riad | *Dubai
+Geografia | facil | Em qual cidade fica o estádio do Maracanã? | *Rio de Janeiro | São Paulo | Belo Horizonte
+Geografia | facil | Em qual cidade fica o MASP, na Avenida Paulista? | Brasília | *São Paulo | Curitiba
+Geografia | facil | Em qual cidade brasileira ficam as Cataratas do Iguaçu? | Curitiba | *Foz do Iguaçu | Florianópolis
+Geografia | facil | Qual cidade é conhecida como "Cidade Maravilhosa"? | Salvador | *Rio de Janeiro | Recife
+Geografia | facil | Qual cidade é conhecida como "Cidade Eterna"? | Atenas | Jerusalém | *Roma
+Geografia | facil | Qual cidade é conhecida como "Big Apple"? | Los Angeles | Chicago | *Nova York
+Geografia | facil | Em qual país fica a cidade de Veneza? | Grécia | *Itália | França
+Geografia | facil | Em qual país fica o Monte Fuji? | *Japão | Coreia do Sul | China
+Geografia | facil | Em qual país fica a Torre de Pisa? | Espanha | *Itália | França
+Geografia | facil | Qual é a cidade mais populosa do Brasil? | Brasília | Rio de Janeiro | *São Paulo
+Geografia | facil | Qual é a cidade mais populosa da América do Sul? | Lima | *São Paulo | Buenos Aires
+Geografia | facil | Qual é o clima predominante no sertão nordestino? | Subtropical | Equatorial | *Semiárido
+Geografia | facil | Qual é o clima predominante no Sul do Brasil? | Semiárido | Equatorial | *Subtropical
+Geografia | facil | Qual é o clima predominante na Antártida? | *Polar | Desértico | Temperado
+Geografia | facil | Quantos estados têm os Estados Unidos? | 48 | 52 | *50
+Geografia | facil | Quantas regiões tem o Brasil? | 6 | 4 | *5
+Geografia | facil | Quantos estados tem o Brasil, sem contar o Distrito Federal? | *26 | 27 | 25
+Geografia | facil | Qual é o menor país do mundo? | *Vaticano | San Marino | Mônaco
+Geografia | facil | Qual é o maior bioma do Brasil? | Mata Atlântica | Cerrado | *Amazônia
+Geografia | facil | Qual é o maior estado do Brasil em área? | Mato Grosso | Pará | *Amazonas
+Geografia | facil | Qual é o estado mais populoso do Brasil? | Rio de Janeiro | Minas Gerais | *São Paulo
 Geografia | medio | Qual é o ponto mais alto da África? | Monte Quênia | Monte Stanley | *Monte Quilimanjaro
 Geografia | medio | Qual é a capital da Nigéria? | Lagos | Kano | *Abuja
 Geografia | medio | Qual é a capital do Marrocos? | *Rabat | Casablanca | Marrakech
 Geografia | medio | Qual rio passa por Budapeste? | Reno | Elba | *Danúbio
 Geografia | medio | Qual é a capital da Suíça? | Zurique | Genebra | *Berna
-Geografia | medio | Qual é a capital do Vietnã? | *Hanói | Da Nang | Ho Chi Minh
 Geografia | medio | Qual destes países não tem saída para o mar? | Chile | Uruguai | *Bolívia
-Geografia | medio | Qual é a capital da Dinamarca? | *Copenhague | Estocolmo | Oslo
-Geografia | medio | Qual é a capital da Polônia? | Cracóvia | *Varsóvia | Praga
-Geografia | medio | Qual é a capital da Tailândia? | Hanói | Manila | *Bangkok
 Geografia | medio | Qual é o ponto mais baixo da superfície terrestre em terra firme? | Lago Titicaca | *Mar Morto | Vale da Morte
 Geografia | medio | Qual é o rio mais longo da Ásia? | Rio Amarelo | *Yangtzé | Mekong
 Geografia | medio | Qual é a capital da Austrália? | Sydney | *Camberra | Melbourne
 Geografia | medio | Qual é a capital da Turquia? | *Ancara | Istambul | Izmir
-Geografia | medio | Qual é a capital da Rússia? | Kiev | *Moscou | São Petersburgo
-Geografia | medio | Qual é a capital da Colômbia? | Medellín | *Bogotá | Cali
-Geografia | medio | Qual é a capital do Equador? | *Quito | Cuenca | Guayaquil
-Geografia | medio | Qual é a capital da Venezuela? | Valência | *Caracas | Maracaibo
-Geografia | medio | Qual é a capital do Uruguai? | *Montevidéu | Punta del Este | Assunção
-Geografia | medio | Qual é a capital do Paraguai? | La Paz | *Assunção | Montevidéu
-Geografia | medio | Qual é a capital da Grécia? | *Atenas | Salônica | Esparta
-Geografia | medio | Qual é a capital da Suécia? | Gotemburgo | Oslo | *Estocolmo
-Geografia | medio | Qual é a capital da Noruega? | Bergen | *Oslo | Estocolmo
-Geografia | medio | Qual é a capital da Finlândia? | Turku | *Helsinque | Tampere
-Geografia | medio | Qual é a capital da Irlanda? | *Dublin | Belfast | Cork
-Geografia | medio | Qual é a capital da Coreia do Sul? | Busan | Pyongyang | *Seul
-Geografia | medio | Qual é a capital da Índia? | Mumbai | *Nova Délhi | Calcutá
 Geografia | medio | Qual é o maior deserto quente do mundo? | Arábia | Kalahari | *Saara
 Geografia | medio | Qual rio passa por Paris? | Tâmisa | Reno | *Sena
 Geografia | medio | Qual rio passa por Londres? | *Tâmisa | Danúbio | Sena
@@ -65,6 +67,57 @@ Geografia | medio | Qual é o país mais populoso da África? | Egito | *Nigéri
 Geografia | medio | Em qual país fica o Taj Mahal? | *Índia | Paquistão | Bangladesh
 Geografia | medio | Em qual país fica a Grande Muralha? | Mongólia | *China | Japão
 Geografia | medio | Qual cidade é conhecida como "Cidade Luz"? | *Paris | Viena | Londres
+Geografia | medio | Em qual cidade fica o Kremlin? | São Petersburgo | *Moscou | Kiev
+Geografia | medio | Em qual cidade fica o Partenon? | *Atenas | Roma | Istambul
+Geografia | medio | Em qual cidade fica a Cidade Proibida? | Seul | *Pequim | Tóquio
+Geografia | medio | Em qual cidade fica a Hagia Sophia (Santa Sofia)? | Ancara | *Istambul | Atenas
+Geografia | medio | Em qual cidade fica o Taj Mahal? | *Agra | Mumbai | Nova Délhi
+Geografia | medio | Em qual cidade fica a Ponte Golden Gate? | Seattle | *São Francisco | Los Angeles
+Geografia | medio | Em qual cidade fica a Torre CN? | *Toronto | Montreal | Vancouver
+Geografia | medio | Em qual cidade fica o Muro das Lamentações? | Cairo | *Jerusalém | Tel Aviv
+Geografia | medio | Em qual cidade fica o Museu do Prado? | *Madri | Barcelona | Lisboa
+Geografia | medio | Em qual cidade fica a sede da ONU? | Genebra | Washington D.C. | *Nova York
+Geografia | medio | O Vaticano fica dentro de qual cidade? | Milão | *Roma | Florença
+Geografia | medio | Em qual cidade fica o Pelourinho? | Olinda | *Salvador | Recife
+Geografia | medio | Em qual cidade fica o Teatro Amazonas? | *Manaus | Porto Velho | Belém
+Geografia | medio | Em qual estado fica Fernando de Noronha? | Bahia | Rio Grande do Norte | *Pernambuco
+Geografia | medio | Em qual estado fica Jericoacoara? | Piauí | *Ceará | Maranhão
+Geografia | medio | Em qual estado fica a cidade de Bonito, famosa pelas águas cristalinas? | Mato Grosso | Goiás | *Mato Grosso do Sul
+Geografia | medio | Em qual estado fica Ouro Preto? | Espírito Santo | Rio de Janeiro | *Minas Gerais
+Geografia | medio | Em qual país fica Angkor Wat? | *Camboja | Vietnã | Tailândia
+Geografia | medio | Em qual país fica a cidade de Petra? | Israel | *Jordânia | Egito
+Geografia | medio | Em qual país fica Chichén Itzá? | Peru | *México | Guatemala
+Geografia | medio | Em qual país fica a ilha de Santorini? | *Grécia | Itália | Turquia
+Geografia | medio | Em qual país ficam as Ilhas Galápagos? | Chile | *Equador | Peru
+Geografia | medio | Em qual país fica Stonehenge? | *Inglaterra (Reino Unido) | França | Irlanda
+Geografia | medio | Qual é a segunda cidade mais populosa do Brasil? | Salvador | Brasília | *Rio de Janeiro
+Geografia | medio | Qual é a cidade mais populosa dos Estados Unidos? | *Nova York | Los Angeles | Chicago
+Geografia | medio | Qual é a cidade mais populosa do Canadá? | Ottawa | Montreal | *Toronto
+Geografia | medio | Qual é a cidade mais populosa da Austrália? | Melbourne | Camberra | *Sydney
+Geografia | medio | Qual é a cidade mais populosa da Turquia? | Ancara | *Istambul | Izmir
+Geografia | medio | Qual é a cidade mais populosa da Nigéria? | Abuja | Kano | *Lagos
+Geografia | medio | Qual é a cidade mais populosa da Alemanha? | Hamburgo | Munique | *Berlim
+Geografia | medio | Qual é a população aproximada da cidade de São Paulo? | 20 milhões | *12 milhões | 5 milhões
+Geografia | medio | Qual é a população aproximada da cidade do Rio de Janeiro? | *6 milhões | 3 milhões | 9 milhões
+Geografia | medio | Qual é a altitude aproximada de Brasília? | 300 m | *1.100 m | 2.500 m
+Geografia | medio | Qual é o tipo de clima de Manaus? | *Equatorial | Semiárido | Subtropical
+Geografia | medio | Qual é o clima predominante em Lisboa? | Polar | *Mediterrâneo | Tropical
+Geografia | medio | Qual é o clima predominante em Londres? | Desértico | *Oceânico | Equatorial
+Geografia | medio | Qual é o clima predominante em Dubai? | Mediterrâneo | Continental | *Desértico
+Geografia | medio | Quantas províncias tem o Canadá? | 7 | 13 | *10
+Geografia | medio | Quantos estados tem a Austrália? | 5 | 8 | *6
+Geografia | medio | Quantos estados tem a Alemanha? | *16 | 20 | 12
+Geografia | medio | Com quantos países o Brasil faz fronteira, contando a Guiana Francesa? | 8 | *10 | 12
+Geografia | medio | Quantos países tem a América do Sul? | 14 | 10 | *12
+Geografia | medio | Quantas nações formam o Reino Unido? | 5 | 3 | *4
+Geografia | medio | Qual é o menor estado do Brasil em área? | Alagoas | *Sergipe | Espírito Santo
+Geografia | medio | Qual é o bioma exclusivamente brasileiro do sertão nordestino? | *Caatinga | Cerrado | Pampa
+Geografia | medio | Qual foi a primeira capital do Brasil? | São Paulo | *Salvador | Rio de Janeiro
+Geografia | medio | Qual cidade era a capital do Brasil antes de Brasília? | Salvador | *Rio de Janeiro | São Paulo
+Geografia | medio | Qual país tem a maior costa do mundo? | Rússia | Austrália | *Canadá
+Geografia | medio | Qual é o maior lago de água doce do mundo em área? | Lago Vitória | *Lago Superior | Lago Baikal
+Geografia | medio | Qual continente tem o maior número de países? | *África | Europa | Ásia
+Geografia | medio | Qual é o único país que ocupa um continente inteiro? | *Austrália | Groenlândia | Islândia
 Geografia | dificil | Qual país tem o maior número de ilhas do mundo? | Indonésia | *Suécia | Filipinas
 Geografia | dificil | Qual é o menor país da América do Sul em área? | Uruguai | *Suriname | Guiana
 Geografia | dificil | Entre quais países fica o Lago Titicaca? | *Peru e Bolívia | Equador e Colômbia | Chile e Argentina
@@ -72,28 +125,14 @@ Geografia | dificil | Qual é o maior país da América Central em área? | *Nic
 Geografia | dificil | Qual estreito liga o Mar Negro ao Mar de Mármara? | *Bósforo | Dardanelos | Gibraltar
 Geografia | dificil | Qual é a ilha mais populosa do mundo? | *Java | Grã-Bretanha | Honshu
 Geografia | dificil | Em qual país fica a cidade de Timbuktu? | Níger | Chade | *Mali
-Geografia | dificil | Qual é a capital da Etiópia? | Nairóbi | *Adis Abeba | Cartum
 Geografia | dificil | Qual é a capital do Quirguistão? | Duchambé | Taxkent | *Bisqueque
-Geografia | dificil | Qual é a capital do Laos? | *Vienciana | Phnom Penh | Rangum
 Geografia | dificil | Em qual país fica a cidade de Samarcanda? | *Uzbequistão | Turcomenistão | Cazaquistão
 Geografia | dificil | Qual é o maior lago da África? | Lago Malawi | *Lago Vitória | Lago Tanganica
 Geografia | dificil | Qual é o maior país do mundo sem saída para o mar? | Bolívia | Mongólia | *Cazaquistão
 Geografia | dificil | Qual é a capital do Cazaquistão? | Taxkent | Almaty | *Astana
 Geografia | dificil | Qual é a capital da Nova Zelândia? | Auckland | Christchurch | *Wellington
 Geografia | dificil | Qual é a capital de Mianmar? | Rangum | Mandalay | *Naypyidaw
-Geografia | dificil | Qual é a capital do Camboja? | Siem Reap | Vienciana | *Phnom Penh
-Geografia | dificil | Qual é a capital do Paquistão? | *Islamabad | Lahore | Carachi
-Geografia | dificil | Qual é a capital do Quênia? | Mombaça | Kampala | *Nairóbi
 Geografia | dificil | Qual é a capital da Tanzânia? | Arusha | *Dodoma | Dar es Salaam
-Geografia | dificil | Qual é a capital da Croácia? | Split | *Zagreb | Belgrado
-Geografia | dificil | Qual é a capital da Sérvia? | *Belgrado | Sarajevo | Novi Sad
-Geografia | dificil | Qual é a capital da Romênia? | Sófia | Budapeste | *Bucareste
-Geografia | dificil | Qual é a capital da Bulgária? | Bucareste | *Sófia | Plovdiv
-Geografia | dificil | Qual é a capital da Eslováquia? | Praga | Liubliana | *Bratislava
-Geografia | dificil | Qual é a capital da Eslovênia? | *Liubliana | Bratislava | Zagreb
-Geografia | dificil | Qual é a capital da Letônia? | Tallinn | Vilnius | *Riga
-Geografia | dificil | Qual é a capital da Estônia? | Helsinque | Riga | *Tallinn
-Geografia | dificil | Qual é a capital da Lituânia? | Riga | *Vilnius | Minsk
 Geografia | dificil | Qual é o lago mais profundo do mundo? | Tanganica | Superior | *Baikal
 Geografia | dificil | Qual estreito separa a Espanha do Marrocos? | Magalhães | Bósforo | *Gibraltar
 Geografia | dificil | Qual é o ponto mais alto da América do Sul? | Huascarán | *Aconcágua | Chimborazo
@@ -101,31 +140,55 @@ Geografia | dificil | Qual é o ponto mais alto da América do Norte? | *Denali 
 Geografia | dificil | Qual é o maior país da África em área? | *Argélia | República Democrática do Congo | Sudão
 Geografia | dificil | Qual país africano é totalmente cercado pela África do Sul? | Essuatíni | Botsuana | *Lesoto
 Geografia | dificil | Qual deserto fica no norte do Chile? | Mojave | Gobi | *Atacama
+Geografia | dificil | Em qual cidade fica a Alhambra? | Córdoba | Sevilha | *Granada
+Geografia | dificil | Em qual cidade fica o Palácio de Schönbrunn? | Salzburgo | Budapeste | *Viena
+Geografia | dificil | Em qual cidade fica a Ponte Carlos? | Viena | Budapeste | *Praga
+Geografia | dificil | Em qual cidade fica o teatro La Scala? | Roma | Veneza | *Milão
+Geografia | dificil | Em qual cidade fica o mercado Ver-o-Peso? | *Belém | São Luís | Manaus
+Geografia | dificil | Em qual cidade fica o Elevador Lacerda? | Recife | Fortaleza | *Salvador
+Geografia | dificil | Em qual país fica a cidade murada de Dubrovnik? | Eslovênia | *Croácia | Montenegro
+Geografia | dificil | Qual cidade, no sul da Argentina, é conhecida como "o fim do mundo"? | Bariloche | *Ushuaia | Mendoza
+Geografia | dificil | Qual é a cidade mais populosa da Nova Zelândia? | *Auckland | Christchurch | Wellington
+Geografia | dificil | Qual é a cidade mais populosa da Suíça? | Berna | Genebra | *Zurique
+Geografia | dificil | Qual é a cidade mais populosa do Equador? | Quito | Cuenca | *Guayaquil
+Geografia | dificil | Qual é a cidade mais populosa da África do Sul? | Cidade do Cabo | *Joanesburgo | Pretória
+Geografia | dificil | Qual é a cidade mais populosa do Marrocos? | Marrakech | Rabat | *Casablanca
+Geografia | dificil | Qual é a cidade mais populosa do Paquistão? | *Carachi | Lahore | Islamabad
+Geografia | dificil | Qual é a cidade mais populosa do Vietnã? | Da Nang | Hanói | *Ho Chi Minh
+Geografia | dificil | Qual destas cidades fica na maior altitude? | Cusco | Bogotá | *La Paz
+Geografia | dificil | Qual é a altitude aproximada da Cidade do México? | *2.200 m | 1.000 m | 3.400 m
+Geografia | dificil | Qual é a altitude aproximada de Quito? | 3.800 m | *2.850 m | 1.500 m
+Geografia | dificil | Qual é a altitude aproximada de La Paz, na Bolívia? | 4.800 m | *3.600 m | 2.000 m
+Geografia | dificil | Qual é o ponto mais alto do Brasil? | Pico da Bandeira | Monte Roraima | *Pico da Neblina
+Geografia | dificil | Qual é o clima predominante em Moscou? | Tropical | *Continental | Mediterrâneo
+Geografia | dificil | Qual é o tipo de clima de Cingapura? | Mediterrâneo | *Equatorial | Desértico
+Geografia | dificil | Quantos países tem a África? | 60 | *54 | 48
+Geografia | dificil | Quantos estados tem a Índia? | 25 | *28 | 32
+Geografia | dificil | Quantos estados tem o México, sem contar a Cidade do México? | 33 | 28 | *31
+Geografia | dificil | Quantas regiões tem a Itália? | *20 | 25 | 15
+Geografia | dificil | Quantos cantões tem a Suíça? | 20 | 30 | *26
+Geografia | dificil | Quantas províncias tem a Argentina, sem contar a Cidade de Buenos Aires? | 18 | *23 | 27
+Geografia | dificil | Quantos estados tem a Nigéria? | 50 | *36 | 24
+Geografia | dificil | Quantas comunidades autônomas tem a Espanha? | *17 | 12 | 21
+Geografia | dificil | Quantas regiões tem a França metropolitana? | 18 | *13 | 9
+Geografia | dificil | Qual é o rio mais extenso inteiramente em território brasileiro? | *São Francisco | Paraná | Tocantins
 Geografia | porracid | Qual é a capital do Turcomenistão? | Taxkent | Duchambé | *Asgabate
-Geografia | porracid | Qual é a capital da Eritreia? | Mogadíscio | Djibuti | *Asmara
 Geografia | porracid | Qual é a capital de Burkina Faso? | Niamei | *Uagadugu | Bamaco
 Geografia | porracid | Qual é a capital do Malawi? | Blantyre | *Lilongwe | Lusaka
 Geografia | porracid | Com quantos países a Alemanha faz fronteira? | 7 | *9 | 11
 Geografia | porracid | Qual é a capital de Brunei? | Kuala Belait | *Bandar Seri Begawan | Muara
 Geografia | porracid | Qual é a capital do Butão? | Punakha | Paro | *Timphu
-Geografia | porracid | Qual é a capital da Mauritânia? | *Nuakchott | Bamaco | Dacar
-Geografia | porracid | Qual é a capital do Níger? | Bamaco | Uagadugu | *Niamei
-Geografia | porracid | Qual é a capital do Chade? | Bangui | *N'Djamena | Cartum
-Geografia | porracid | Qual é a capital de Madagascar? | Maputo | *Antananarivo | Toamasina
-Geografia | porracid | Qual é a capital da Moldávia? | Tiraspol | *Chisinau | Bucareste
-Geografia | porracid | Qual é a capital da Geórgia, país do Cáucaso? | Erevan | *Tbilisi | Baku
-Geografia | porracid | Qual é a capital do Azerbaijão? | Tbilisi | *Baku | Erevan
-Geografia | porracid | Qual é a capital da Armênia? | Tbilisi | *Erevan | Baku
-Geografia | porracid | Qual é a capital do Tajiquistão? | Bisqueque | Asgabate | *Duchambé
-Geografia | porracid | Qual é a capital de Samoa? | *Apia | Nuku'alofa | Suva
-Geografia | porracid | Qual é a capital de Fiji? | Honiara | *Suva | Apia
-Geografia | porracid | Qual é a capital do Suriname? | Caiena | *Paramaribo | Georgetown
-Geografia | porracid | Qual é a capital da Guiana? | Paramaribo | Caiena | *Georgetown
 Geografia | porracid | Qual é o maior lago da Europa? | Lago Vänern | Lago Onega | *Lago Ladoga
-Geografia | porracid | Qual é a capital do Lesoto? | Gaborone | Mbabane | *Maseru
-Geografia | porracid | Qual é a capital da Namíbia? | *Windhoek | Lusaka | Walvis Bay
-Geografia | porracid | Qual é a capital da Zâmbia? | *Lusaka | Lilongwe | Harare
-Geografia | porracid | Qual é a capital de Gana? | Lomé | *Acra | Kumasi
+Geografia | porracid | Qual cidade é conhecida como "Cidade Branca", e o nome local significa isso? | *Belgrado | Zagreb | Sófia
+Geografia | porracid | Qual é a cidade mais populosa da Bolívia? | La Paz | *Santa Cruz de la Sierra | Sucre
+Geografia | porracid | Qual é a cidade mais populosa da Tanzânia? | Arusha | *Dar es Salaam | Dodoma
+Geografia | porracid | Qual é a cidade mais populosa do Cazaquistão? | Astana | *Almaty | Shymkent
+Geografia | porracid | Qual é a cidade mais populosa de Mianmar? | Naypyidaw | *Yangon | Mandalay
+Geografia | porracid | Qual é a cidade mais populosa da Costa do Marfim? | Yamoussoukro | *Abidjã | Bouaké
+Geografia | porracid | Quantos estados tem a Malásia? | 9 | 16 | *13
+Geografia | porracid | Quantas províncias tem a Holanda? | *12 | 16 | 8
+Geografia | porracid | Com quantos países a China faz fronteira por terra? | 10 | *14 | 18
+Geografia | porracid | Qual país tem o maior número de fusos horários, contando seus territórios? | Rússia | *França | Estados Unidos
 
 # ---- História ----
 História | facil | Em que ano caiu o Muro de Berlim? | 1985 | *1989 | 1991
