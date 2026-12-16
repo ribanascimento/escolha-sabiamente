@@ -1,34 +1,135 @@
-# Escolha Sabiamente — NOVAS perguntas (difíceis)
+# TENTACID — perguntas
 # Formato: Pergunta | resposta 1 | resposta 2 | resposta 3  (a correta começa com *)
-Qual é a capital do Butão? | Katmandu | Daca | *Timbu
-Qual é o elemento químico mais abundante na crosta terrestre, em massa? | Silício | *Oxigênio | Alumínio
-Em que ano começou a Revolução Francesa? | 1776 | 1804 | *1789
-Quem pintou "Guernica"? | Salvador Dalí | Joan Miró | *Pablo Picasso
-Qual é o maior lago do mundo em área de superfície? | Lago Superior | *Mar Cáspio | Lago Vitória
-Quem escreveu "Crime e Castigo"? | Liev Tolstói | Anton Tchekhov | *Fiódor Dostoiévski
-Qual é a velocidade aproximada do som no ar? | 120 m/s | *340 m/s | 1.000 m/s
-Como se chama a divisão celular que gera duas células filhas idênticas? | Meiose | Osmose | *Mitose
-Em que ano aconteceu a Batalha de Waterloo? | 1805 | *1815 | 1830
-Qual é a capital do Canadá? | Toronto | Montreal | *Ottawa
-Qual planeta do Sistema Solar tem o dia mais longo, ou seja, a rotação mais lenta? | Mercúrio | *Vênus | Júpiter
-Quem foi o primeiro ser humano a ir ao espaço? | Neil Armstrong | Alan Shepard | *Yuri Gagarin
-Quem escreveu "Orgulho e Preconceito"? | Charlotte Brontë | Mary Shelley | *Jane Austen
-Qual vitamina o corpo produz quando a pele recebe luz do sol? | Vitamina C | *Vitamina D | Vitamina K
-Qual é a fórmula química da água oxigenada? | H2O | HClO | *H2O2
-Qual é o país mais populoso da África? | Egito | Etiópia | *Nigéria
-Quem escreveu "Vidas Secas"? | Rachel de Queiroz | José Lins do Rego | *Graciliano Ramos
-Qual era a capital do Brasil antes de ser o Rio de Janeiro? | São Paulo | Recife | *Salvador
-Qual estreito separa a Ásia da América do Norte? | Estreito de Gibraltar | *Estreito de Bering | Estreito de Magalhães
-Qual é o maior órgão do corpo humano? | Fígado | Intestino | *Pele
-Qual cidade sediou os Jogos Olímpicos de 1992? | Atlanta | Seul | *Barcelona
-Qual é a capital da Turquia? | Istambul | Izmir | *Ancara
-Qual metal é líquido à temperatura ambiente? | Chumbo | Estanho | *Mercúrio
-Qual matemático ficou famoso por um "Último Teorema"? | Leonhard Euler | Carl Friedrich Gauss | *Pierre de Fermat
-Quantos lados tem um dodecágono? | 10 | 14 | *12
-Qual é a raiz cúbica de 343? | 6 | 8 | *7
-Qual país tem a maior costa do mundo? | Rússia | Austrália | *Canadá
-Quem completou a primeira volta ao mundo depois da morte de Magalhães? | Vasco da Gama | Américo Vespúcio | *Juan Sebastián Elcano
-Qual elemento químico tem o símbolo Sn? | Sódio | Enxofre | *Estanho
-Qual é a distância aproximada entre a Terra e o Sol? | 15 milhões de km | 1,5 bilhão de km | *150 milhões de km
-Em qual peça de Shakespeare aparece o personagem Iago? | Macbeth | Hamlet | *Otelo
-Qual é a capital da Nova Zelândia? | Auckland | Christchurch | *Wellington
+Qual é a capital da Mongólia? | Pyongyang | Astana | *Ulan Bator
+Qual país tem o maior número de ilhas do mundo? | Indonésia | *Suécia | Filipinas
+Qual é o ponto mais alto da África? | Monte Stanley | Monte Quênia | *Monte Quilimanjaro
+Qual é a capital da Nigéria? | *Abuja | Lagos | Kano
+Qual é o menor país da América do Sul em área? | *Suriname | Uruguai | Guiana
+Entre quais países fica o Lago Titicaca? | Chile e Argentina | Equador e Colômbia | *Peru e Bolívia
+Qual é a capital do Marrocos? | Casablanca | *Rabat | Marrakech
+Qual rio passa por Budapeste? | Elba | Reno | *Danúbio
+Qual é o maior país da América Central em área? | Honduras | Costa Rica | *Nicarágua
+Em qual país fica Machu Picchu? | Equador | Bolívia | *Peru
+Qual é a capital da Suíça? | *Berna | Zurique | Genebra
+Qual estreito liga o Mar Negro ao Mar de Mármara? | Gibraltar | Dardanelos | *Bósforo
+Qual é a ilha mais populosa do mundo? | *Java | Grã-Bretanha | Honshu
+Qual é o maior estado brasileiro em área? | *Amazonas | Mato Grosso | Pará
+Qual é a capital do Vietnã? | Ho Chi Minh | *Hanói | Da Nang
+Em qual país fica a cidade de Timbuktu? | *Mali | Níger | Chade
+Qual é a capital da Etiópia? | Cartum | Nairóbi | *Adis Abeba
+Qual destes países não tem saída para o mar? | *Bolívia | Uruguai | Chile
+Quem foi o primeiro imperador romano? | Nero | Júlio César | *Augusto
+Em que ano caiu o Muro de Berlim? | 1985 | *1989 | 1991
+Qual civilização construiu Machu Picchu? | Maia | Asteca | *Inca
+Quem liderou a Revolução Cubana ao lado de Che Guevara? | *Fidel Castro | Salvador Allende | Hugo Chávez
+Qual rei francês ficou conhecido como "Rei Sol"? | Carlos X | *Luís XIV | Luís XVI
+Em que ano foi assinada a Lei Áurea? | 1871 | 1885 | *1888
+Em que ano Santos Dumont voou com o 14-Bis em Paris? | 1901 | *1906 | 1914
+Qual guerra aconteceu na península coreana entre 1950 e 1953? | *Guerra da Coreia | Guerra do Golfo | Guerra do Vietnã
+Qual imperador mongol fundou o maior império contíguo da história? | Tamerlão | Kublai Khan | *Gengis Khan
+Qual líder da Inconfidência Mineira foi executado em 1792? | *Tiradentes | Frei Caneca | Cipriano Barata
+Em que ano Pedro Álvares Cabral chegou ao Brasil? | 1492 | *1500 | 1530
+Qual presidente do Brasil inaugurou Brasília em 1960? | *Juscelino Kubitschek | Jânio Quadros | Getúlio Vargas
+Qual país lançou o primeiro satélite artificial, o Sputnik? | *União Soviética | China | Estados Unidos
+Qual batalha de 1066 levou à conquista normanda da Inglaterra? | Azincourt | *Hastings | Crécy
+Qual faraó teve o túmulo encontrado quase intacto por Howard Carter em 1922? | Ramsés II | *Tutancâmon | Quéops
+Qual cidade foi destruída pela erupção do Vesúvio em 79 d.C., junto com Herculano? | Siracusa | Cartago | *Pompeia
+Quem escreveu as 95 teses que iniciaram a Reforma Protestante? | João Calvino | *Martinho Lutero | Ulrico Zuínglio
+Qual potência concedeu a independência à Índia em 1947? | *Reino Unido | França | Portugal
+Qual acordo de 1648 encerrou a Guerra dos Trinta Anos? | Tratado de Utrecht | *Paz de Vestfália | Tratado de Versalhes
+Qual elemento químico tem o símbolo Pb? | Prata | *Chumbo | Platina
+Qual cientista formulou as três leis do movimento planetário? | Nicolau Copérnico | Galileu Galilei | *Johannes Kepler
+Qual é a unidade de medida da frequência? | *Hertz | Joule | Pascal
+Qual organela celular é responsável pela respiração celular? | *Mitocôndria | Ribossomo | Lisossomo
+Qual é o pH da água pura a 25 °C? | 0 | *7 | 14
+Qual planeta anão está no cinturão de asteroides? | *Ceres | Éris | Haumea
+Qual é o gás nobre mais leve? | *Hélio | Neônio | Argônio
+Qual cientista descobriu a radioatividade natural em 1896? | *Henri Becquerel | Marie Curie | Ernest Rutherford
+Quantos elementos químicos há na tabela periódica atual? | 108 | *118 | 120
+Qual lei de Newton fala de ação e reação? | *Terceira Lei | Segunda Lei | Primeira Lei
+Qual é o maior osso do braço? | Ulna | Rádio | *Úmero
+Qual hormônio regula o açúcar no sangue? | Tiroxina | *Insulina | Adrenalina
+Qual tipo sanguíneo é considerado doador universal? | AB positivo | A negativo | *O negativo
+Em qual camada da atmosfera ocorre a maior parte dos fenômenos do tempo? | *Troposfera | Estratosfera | Mesosfera
+Quantos corações tem um polvo? | 1 | 2 | *3
+Qual é o animal vivo mais pesado do mundo? | *Baleia-azul | Elefante-africano | Tubarão-baleia
+O que mede a escala Richter? | A velocidade do vento | *A magnitude de terremotos | A temperatura
+Quem criou a teoria da relatividade geral? | *Albert Einstein | Niels Bohr | Isaac Newton
+Qual é a fórmula química do sal de cozinha? | *NaCl | CaCO3 | KCl
+Qual é a estrela mais próxima da Terra depois do Sol? | Betelgeuse | *Proxima Centauri | Sirius
+Qual telescópio espacial foi lançado em 1990? | *Hubble | Kepler | James Webb
+Qual metal é o melhor condutor de eletricidade? | Ouro | *Prata | Cobre
+Quantos ossos tem a mão humana, contando o punho? | 19 | *27 | 33
+Quais células do sangue combatem infecções? | *Leucócitos | Plaquetas | Hemácias
+Qual vitamina previne o escorbuto? | Vitamina B12 | *Vitamina C | Vitamina D
+Em quantos kelvins a água ferve ao nível do mar? | 273 | *373 | 473
+O que é um ano-luz? | *Uma unidade de distância | Uma unidade de velocidade | Uma unidade de tempo
+Quem escreveu "Dom Quixote"? | Gil Vicente | Luís de Camões | *Miguel de Cervantes
+Quem escreveu "Os Lusíadas"? | *Luís de Camões | Eça de Queirós | Fernando Pessoa
+Quem pintou "O Grito"? | Vincent van Gogh | Gustav Klimt | *Edvard Munch
+Quem pintou "A Noite Estrelada"? | *Vincent van Gogh | Claude Monet | Paul Cézanne
+Qual compositor brasileiro escreveu as "Bachianas Brasileiras"? | Tom Jobim | Carlos Gomes | *Heitor Villa-Lobos
+Quem escreveu "1984"? | Aldous Huxley | Ray Bradbury | *George Orwell
+Quem escreveu "Cem Anos de Solidão"? | Jorge Luis Borges | Mario Vargas Llosa | *Gabriel García Márquez
+Quem é o autor de "O Pequeno Príncipe"? | Júlio Verne | *Antoine de Saint-Exupéry | Victor Hugo
+Quem escreveu "Capitães da Areia"? | Graciliano Ramos | *Jorge Amado | Érico Veríssimo
+Qual ópera de Verdi tem a famosa "Marcha Triunfal"? | La Traviata | Rigoletto | *Aida
+Quem compôs a Nona Sinfonia, com o "Hino à Alegria"? | Wolfgang Mozart | *Ludwig van Beethoven | Johannes Brahms
+Qual pintor espanhol criou "As Meninas"? | *Diego Velázquez | Francisco Goya | El Greco
+Quem esculpiu "O Pensador"? | *Auguste Rodin | Michelangelo | Donatello
+Em que cidade fica o Museu do Prado? | Barcelona | Lisboa | *Madri
+Quem escreveu "A Divina Comédia"? | *Dante Alighieri | Boccaccio | Petrarca
+Quem escreveu "Frankenstein"? | Emily Brontë | *Mary Shelley | Virginia Woolf
+Qual poeta brasileiro escreveu "Poema de Sete Faces"? | Manuel Bandeira | *Carlos Drummond de Andrade | Vinicius de Moraes
+Quem escreveu "O Cortiço"? | Raul Pompeia | *Aluísio Azevedo | Machado de Assis
+Quem escreveu "Macunaíma"? | *Mário de Andrade | Oswald de Andrade | Monteiro Lobato
+Quem pintou "Abaporu"? | Di Cavalcanti | Cândido Portinari | *Tarsila do Amaral
+Qual banda lançou o álbum "The Dark Side of the Moon"? | Led Zeppelin | *Pink Floyd | Queen
+Quem é conhecido como o "Rei do Baião"? | Jackson do Pandeiro | Dominguinhos | *Luiz Gonzaga
+Em que país foi disputada a primeira Copa do Mundo de futebol, em 1930? | *Uruguai | Brasil | Itália
+Quem fez 13 gols na Copa do Mundo de 1958, um recorde para uma única edição? | Gerd Müller | *Just Fontaine | Pelé
+Qual país sediou a Copa do Mundo de 2010? | Alemanha | *África do Sul | Rússia
+Em qual esporte se disputa a Copa Davis? | Vôlei | *Tênis | Golfe
+Quantos jogadores de cada time ficam em quadra no vôlei? | 5 | *6 | 7
+Qual é a distância oficial de uma maratona? | 21 km | *42,195 km | 50 km
+Qual cidade sediou os Jogos Olímpicos de 2000? | Pequim | Atenas | *Sydney
+Quem criou o sistema operacional Linux? | Bill Gates | Dennis Ritchie | *Linus Torvalds
+Em que ano foi lançado o primeiro iPhone? | 2005 | *2007 | 2010
+Qual linguagem é usada para estruturar páginas da web? | *HTML | SQL | Python
+O que significa a sigla CPU? | Placa de vídeo | Memória RAM | *Unidade Central de Processamento
+Quem inventou a World Wide Web? | *Tim Berners-Lee | Vint Cerf | Steve Jobs
+Quanto é 2 elevado a 10? | 512 | *1024 | 2048
+Qual é o próximo número primo depois de 23? | 25 | 27 | *29
+Quanto vale a soma dos ângulos internos de um hexágono? | 540° | *720° | 900°
+Quanto é 7! dividido por 5!? | 35 | *42 | 49
+Qual é a área de um círculo de raio 3? | 3π | 6π | *9π
+Qual é a capital de Santa Catarina? | *Florianópolis | Blumenau | Joinville
+Qual é a capital do Acre? | *Rio Branco | Boa Vista | Porto Velho
+Qual é a capital do Tocantins? | Araguaína | Gurupi | *Palmas
+Qual é o bioma predominante em Goiás? | Caatinga | *Cerrado | Pampa
+Qual rio corta a cidade de São Paulo? | Paraná | Iguaçu | *Tietê
+O ponto extremo norte do Brasil, o Monte Caburaí, fica em qual estado? | *Roraima | Amazonas | Amapá
+Qual é o menor estado brasileiro em área? | Rio de Janeiro | *Sergipe | Alagoas
+Em que ano foi lançado o Plano Real? | 1990 | *1994 | 1999
+Quem foi o primeiro presidente eleito pelo voto direto depois da ditadura militar? | José Sarney | *Fernando Collor | Itamar Franco
+Em que ano foi promulgada a atual Constituição brasileira? | 1985 | *1988 | 1991
+Quem foi o primeiro presidente do Brasil? | *Deodoro da Fonseca | Floriano Peixoto | Campos Sales
+Qual é o animal que simboliza a organização WWF? | Tigre | Elefante | *Panda-gigante
+Qual é o maior felino do mundo? | Leão | *Tigre | Onça-pintada
+Qual ave que não voa é símbolo da Nova Zelândia? | Emu | Avestruz | *Kiwi
+Qual é o maior réptil vivo do mundo? | Dragão-de-komodo | *Crocodilo-de-água-salgada | Anaconda
+Qual ave é a mais rápida em mergulho? | Albatroz | *Falcão-peregrino | Águia-real
+Qual mamífero bota ovos? | Canguru | Tatu | *Ornitorrinco
+Qual é o idioma mais falado do mundo, somando nativos e não nativos? | Mandarim | *Inglês | Espanhol
+Qual país é o maior produtor de café do mundo? | Colômbia | Vietnã | *Brasil
+Qual país é a origem da tequila? | *México | Cuba | Peru
+Qual é a moeda oficial da Suíça? | Coroa | *Franco suíço | Euro
+Qual é a capital da Dinamarca? | Oslo | *Copenhague | Estocolmo
+Qual é a língua oficial da Áustria? | *Alemão | Tcheco | Húngaro
+Qual é a capital do Peru? | *Lima | La Paz | Quito
+Qual é a capital da Polônia? | Praga | Cracóvia | *Varsóvia
+Quem pintou "O Nascimento de Vênus"? | *Sandro Botticelli | Rafael | Ticiano
+Qual elemento é essencial para a fotossíntese e é absorvido pelas plantas do ar? | Nitrogênio | Hélio | *Dióxido de carbono
+Qual é a capital da Tailândia? | Manila | Hanói | *Bangkok
+Qual é o rio mais extenso do Brasil, inteiramente dentro do país? | *São Francisco | Tocantins | Paraná
+Qual cantor brasileiro é autor de "Águas de Março"? | Caetano Veloso | *Tom Jobim | Chico Buarque
