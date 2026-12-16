@@ -1,13 +1,32 @@
-# Escolha Sabiamente — perguntas
+# Escolha Sabiamente — perguntas DIFÍCEIS
 # Formato: Pergunta | resposta 1 | resposta 2 | resposta 3  (a correta começa com *)
-Qual é o maior planeta do Sistema Solar? | *Júpiter | Saturno | Netuno
-Qual é o maior rio do Brasil? | São Francisco | *Amazonas | Paraná
-Em que continente fica o Egito? | Ásia | Europa | *África
-Quantos segundos tem um minuto? | 30 | *60 | 100
-Qual é o animal terrestre mais rápido do mundo? | *Guepardo | Leão | Cavalo
-Quem escreveu o livro "Dom Casmurro"? | José de Alencar | *Machado de Assis | Monteiro Lobato
-Qual é o símbolo químico do ouro? | Ag | Fe | *Au
-Qual país tem o formato de uma bota? | *Itália | França | Espanha
-Quantos ossos tem o corpo de um adulto? | 106 | *206 | 306
-Qual é a capital da Argentina? | Montevidéu | Santiago | *Buenos Aires
- 
+Qual é o número atômico do tungstênio? | 47 | *74 | 82
+Em que ano foi deposto Rômulo Augústulo, o último imperador romano do Ocidente? | 410 | 395 | *476
+Qual é a capital do Cazaquistão? | Almaty | *Astana | Bisqueque
+Qual é o menor osso do corpo humano? | Martelo | Bigorna | *Estribo
+Qual é o rio mais extenso da Europa? | Danúbio | *Volga | Reno
+Quem escreveu "Grande Sertão: Veredas"? | Graciliano Ramos | Jorge Amado | *João Guimarães Rosa
+Qual tratado dividiu as terras do Novo Mundo entre Portugal e Espanha em 1494? | Tratado de Utrecht | *Tratado de Tordesilhas | Tratado de Madri
+Qual é o maior deserto do mundo, contando os polares? | Saara | Gobi | *Antártico
+Quem formulou, de forma independente de Darwin, a teoria da evolução por seleção natural? | Gregor Mendel | *Alfred Russel Wallace | Thomas Huxley
+Quem foi o primeiro presidente civil do Brasil? | Deodoro da Fonseca | Floriano Peixoto | *Prudente de Morais
+Qual é a montanha mais alta do Brasil? | Pico da Bandeira | *Pico da Neblina | Monte Roraima
+Qual cientista propôs o princípio da incerteza? | Niels Bohr | *Werner Heisenberg | Erwin Schrödinger
+Qual é a capital da Austrália? | Sydney | Melbourne | *Camberra
+Qual é o planeta mais quente do Sistema Solar? | Mercúrio | *Vênus | Marte
+Quantos cromossomos tem uma célula humana normal (não reprodutiva)? | 44 | *46 | 48
+Quem compôs "As Quatro Estações"? | Bach | Händel | *Vivaldi
+Qual tratado encerrou a Primeira Guerra Mundial com a Alemanha, em 1919? | Tratado de Viena | *Tratado de Versalhes | Tratado de Paris
+Qual é o gás mais abundante na atmosfera terrestre? | Oxigênio | Argônio | *Nitrogênio
+Quem escreveu "O Príncipe"? | Thomas Hobbes | Erasmo de Roterdã | *Nicolau Maquiavel
+Qual é a unidade de medida da resistência elétrica? | Volt | *Ohm | Watt
+Em que cidade fica o Museu Hermitage? | Moscou | *São Petersburgo | Kiev
+Qual é a maior lua de Saturno? | Europa | Ganimedes | *Titã
+Quem descobriu a penicilina? | Louis Pasteur | Robert Koch | *Alexander Fleming
+Qual era o nome do navio em que Charles Darwin viajou ao redor do mundo? | HMS Victory | *HMS Beagle | HMS Endeavour
+Qual país tem o maior número de fusos horários, contando seus territórios? | Rússia | Estados Unidos | *França
+Qual é o ponto mais profundo dos oceanos? | Fossa de Porto Rico | *Fossa das Marianas | Fossa de Java
+Quem escreveu "Crítica da Razão Pura"? | Hegel | Nietzsche | *Immanuel Kant
+Qual é a língua mais falada do mundo como língua nativa? | Inglês | Espanhol | *Mandarim
+Qual é a galáxia espiral de grande porte mais próxima da Via Láctea? | Triângulo | *Andrômeda | Sombreiro
+Quanto é 15% de 240? | 32 | *36 | 40
