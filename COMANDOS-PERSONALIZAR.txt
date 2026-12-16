@@ -1,17 +1,19 @@
 TENTACID — COMANDOS DE PERSONALIZAÇÃO (só subs)
-Digite no chat: #nome   (maiúscula ou minúscula, com ou sem acento)
-Cada parte guarda um item por vez. Para tirar: #sem<item>  (ex.: #semoculos).  #limpar tira os extras, #aleatorio sorteia um visual novo.
 
-== CABEÇA (chapéus e afins) ==
+Digite no chat:  #nome   (maiúscula ou minúscula, com ou sem acento, tanto faz)
+- Cada parte do boneco guarda 1 item por vez; um novo item da mesma parte substitui o anterior. Partes diferentes combinam à vontade.
+- Tirar um item:  #sem<item>   (ex.: #semoculos)    Tirar todos os extras:  #limpar    Visual novo sorteado:  #aleatorio
+
+=== CABEÇA — chapéus e afins ===
   #bone   → Boné
   #cartola   → Cartola
   #gorro  #touca   → Gorro
-  #coroa   → Coroa
+  #coroa  #rei   → Coroa
   #capacete   → Capacete
   #fone  #fones  #headphone   → Fones
-  #gato  #orelhas  #orelhadegato  #orelhasdegato   → Orelhas de gato
-  #diabo  #chifre  #chifres   → Chifres
-  #anjo  #aureola   → Auréola
+  #gato  #orelhasdegato  #orelhadegato   → Orelhas de gato
+  #chifre  #chifres  #diabo   → Chifres
+  #aureola  #anjo   → Auréola
   #bruxa  #chapeudebruxa   → Chapéu de bruxa
   #cowboy  #chapeudecowboy   → Chapéu de cowboy
   #chef  #cozinheiro   → Chapéu de chef
@@ -22,17 +24,54 @@ Cada parte guarda um item por vez. Para tirar: #sem<item>  (ex.: #semoculos).  #
   #palha  #chapeudepalha   → Chapéu de palha
   #pirata  #chapeudepirata   → Chapéu de pirata
   #bandana   → Bandana
+  #mago  #chapeudemago   → Chapéu de mago
+  #coroadeflores  #flores   → Coroa de flores
+  #viking   → Capacete viking
+  #obra  #capaceteobra  #pedreiro   → Capacete de obra
+  #unicornio   → Unicórnio
+  #orelhasdecoelho  #coelho   → Orelhas de coelho
+  #antenas  #alien   → Antenas
+  #laco   → Laço
+  #abobora   → Abóbora
+  #abacaxi   → Abacaxi
+  #viseira   → Viseira
+  #urso  #orelhasdeurso   → Orelhas de urso
+  #coco  #chapeucoco   → Chapéu coco
+  #bonepratras  #bonevirado   → Boné de lado
+  #gorrodela  #la   → Gorro de lã
 
-== ROSTO E PESCOÇO ==
+=== CABELO — estilos (use também #cabelo<estilo>) ===
+  #careca   → Careca
+  #curto   → Curto
+  #longo   → Longo
+  #espetado   → Espetado
+  #afro  #blackpower   → Black power
+  #moicano   → Moicano
+  #coque   → Coque
+  #rabo  #rabodecavalo   → Rabo de cavalo
+  #chanel  #bob   → Chanel
+  #topete   → Topete
+  #chiquinha  #mariachiquinha   → Maria-chiquinha
+  #tranca   → Trança
+  #cacheado   → Cacheado
+  #raspado   → Raspado
+  #mullet   → Mullet
+  #dread  #dreads   → Dreads
+  #trancasduplas   → Tranças duplas
+  #samurai  #topknot   → Coque samurai
+  #franja   → Franja
+  #raboalto   → Rabo alto
+  #cabelodepalhaco   → Palhaço
+  #monge   → Monge
+  #topetao  #pompadour   → Topetão
+  #cabelodefogo   → Cabelo de fogo
+  #ondulado   → Ondulado
+
+=== ROSTO — óculos, barbas, máscaras ===
   #oculos  #oculosredondo   → Óculos redondo
-  #solar  #oculosdesol  #oculosescuro   → Óculos escuro
+  #oculosescuro  #oculosdesol  #solar   → Óculos escuro
   #mascara   → Máscara
   #bigode   → Bigode
-  #borboleta  #gravataborboleta   → Gravata borboleta
-  #cachecol   → Cachecol
-  #colar   → Colar dourado
-  #capa   → Capa
-  #gravata   → Gravata
   #oculos3d   → Óculos 3D
   #monoculo   → Monóculo
   #oculoscoracao   → Óculos coração
@@ -40,15 +79,40 @@ Cada parte guarda um item por vez. Para tirar: #sem<item>  (ex.: #semoculos).  #
   #bigodefrances   → Bigode francês
   #heroi  #mascaraheroi  #mascaradeheroi   → Máscara de herói
   #palhaco  #narizdepalhaco   → Nariz de palhaço
+  #aviador  #oculosaviador   → Óculos aviador
+  #nerd  #oculosnerd  #oculosquadrado   → Óculos nerd
+  #tapaolho   → Tapa-olho
+  #natacao  #oculosnatacao   → Óculos de natação
+  #bigodao   → Bigodão
+  #cavanhaque   → Cavanhaque
+  #barbabranca   → Barba branca
+  #pirulito   → Pirulito
+
+=== PESCOÇO E PEITO — gravatas, colares, cachecóis ===
+  #borboleta  #gravataborboleta   → Gravata borboleta
+  #cachecol   → Cachecol
+  #colar   → Colar dourado
+  #gravata   → Gravata
   #medalha   → Medalha
   #havaiano  #colarhavaiano   → Colar havaiano
   #lenco   → Lenço
   #suspensorio   → Suspensório
+  #perolas  #colardeperolas   → Pérolas
+  #cachecollistrado   → Cachecol listrado
+  #gola   → Gola de palhaço
+  #fonespescoco   → Fones no pescoço
+  #cracha   → Crachá
+  #estetoscopio   → Estetoscópio
+  #corrente   → Corrente de ouro
+  #boa  #penas   → Boá de penas
+  #babador   → Babador
+  #avental   → Avental
+  #colardecoracao   → Colar de coração
 
-== DETALHES DO ROSTO ==
+=== DETALHES DO ROSTO — pinturas, marcas ===
   #brinco   → Brinco
   #piercing   → Piercing
-  #tatuagem   → Tatuagem rosto
+  #tatuagem   → Tatuagem no rosto
   #bochechas   → Bochechas
   #cicatriz   → Cicatriz
   #sardas   → Sardas
@@ -60,15 +124,45 @@ Cada parte guarda um item por vez. Para tirar: #sem<item>  (ex.: #semoculos).  #
   #curativo   → Curativo
   #coracaonabochecha   → Coração na bochecha
   #suor   → Suor
+  #bigodesdegato   → Bigodes de gato
+  #cilios   → Cílios
+  #barbaporfazer   → Barba por fazer
+  #brasil  #bandeiradobrasil   → Bandeira do Brasil
+  #tigre   → Tigre
+  #pinta   → Pinta
+  #olheiras   → Olheiras
+  #glitter   → Glitter
+  #sobrancelhacortada   → Sobrancelha cortada
 
-== ITENS DE MÃO ==
-  #mochila   → Mochila
-  #asas  #asinhas   → Asinhas
+=== OLHOS ===
+  #piscadinha  #pisca   → Piscadinha
+  #olhosdeestrela   → Olhos de estrela
+  #olhosdecoracao  #apaixonado   → Olhos de coração
+  #olhosdecifrao   → Olhos de cifrão
+  #hipnotizado  #espiral   → Hipnotizado
+  #olhosx  #ko   → Olhos X
+  #bravo   → Bravo
+  #sonolento   → Sonolento
+  #olhosbrilhantes   → Olhos brilhantes
+  #olhosdegato   → Olhos de gato
+  #olhosvermelhos   → Olhos vermelhos
+
+=== BOCA ===
+  #sorrisao  #sorriso   → Sorrisão
+  #surpreso   → Surpreso
+  #lingua   → Língua pra fora
+  #beijo   → Beijo
+  #dentes   → Dentes
+  #triste   → Triste
+  #presas  #vampiro   → Presas
+  #torto   → Sorriso torto
+  #dentuco   → Dentuço
+
+=== ITENS DE MÃO ===
   #violao   → Violão
   #balao   → Balão
   #bandeira  #bandeirinha   → Bandeirinha
   #skate   → Skate
-  #slime  #petslime   → Pet slime
   #guardachuva   → Guarda-chuva
   #estrelaflutuante   → Estrela flutuante
   #espada   → Espada
@@ -79,71 +173,128 @@ Cada parte guarda um item por vez. Para tirar: #sem<item>  (ex.: #semoculos).  #
   #pipoca   → Pipoca
   #maca   → Maçã
   #controle  #videogame   → Controle
+  #guitarra   → Guitarra
+  #cafe   → Café
+  #livro   → Livro
+  #martelo   → Martelo
+  #bola   → Bola de futebol
+  #varinha   → Varinha mágica
+  #cetro   → Cetro
+  #hamburguer   → Hambúrguer
+  #camera   → Câmera
+  #celular   → Celular
+  #tocha   → Tocha
+  #bastao   → Bastão
+  #banana   → Banana
+  #cenoura   → Cenoura
 
-== EFEITOS ==
+=== COSTAS — asas, capas, mochilas ===
+  #mochila   → Mochila
+  #asas  #asasdeanjo   → Asas de anjo
+  #capa   → Capa
+  #asasdemorcego   → Asas de morcego
+  #asasdeborboleta   → Asas de borboleta
+  #jetpack   → Jetpack
+  #violaonascostas   → Violão nas costas
+  #espadanascostas   → Espada nas costas
+  #arco  #arcoeflecha   → Arco e flecha
+  #casco   → Casco de tartaruga
+  #rabodegato  #caudadegato   → Rabo de gato
+  #rabodediabo   → Rabo de diabo
+  #escudo   → Escudo
+  #asasdedragao   → Asas de dragão
+
+=== MASCOTE (ao lado do boneco) ===
+  #gatinho   → Gatinho
+  #cachorrinho  #cachorro   → Cachorrinho
+  #pintinho   → Pintinho
+  #patinho   → Patinho
+  #pinguim   → Pinguim
+  #coelhinho   → Coelhinho
+  #sapo   → Sapo
+  #porquinho  #porco   → Porquinho
+  #tartaruga   → Tartaruga
+  #robo  #robozinho   → Robozinho
+  #dragao  #dragaozinho   → Dragãozinho
+  #caracol   → Caracol
+  #slime  #petslime   → Slime
+
+=== EFEITOS ao redor do boneco ===
   #brilhos   → Brilhos
   #coracoes   → Corações
   #notas  #notasmusicais   → Notas musicais
   #chuva  #nuvem  #nuvemdechuva   → Nuvem de chuva
   #fogo  #chamas   → Chamas nos pés
-  #aura   → Aura dourada
+  #aura  #auradourada   → Aura dourada
   #tatuagemnobraco   → Tatuagem no braço
   #estrelanopeito   → Estrela no peito
   #raios   → Raios
   #neve   → Neve
   #fantasma  #fantasminha   → Fantasminha
-  #grana  #dinheiro   → Dinheiro
+  #dinheiro  #grana   → Dinheiro
   #zzz  #sono   → Zzz
-  #bravo  #raiva   → Raiva
+  #raiva   → Raiva
   #arcoiris   → Arco-íris
+  #confete   → Confete
+  #bolhas   → Bolhas
+  #petalas  #sakura   → Pétalas
+  #borboletas   → Borboletas
+  #eletricidade   → Eletricidade
+  #auraroxa   → Aura roxa
+  #planetas  #planetinhas   → Planetinhas
+  #cadentes  #estrelascadentes   → Estrelas cadentes
 
-== CABELO (estilo) ==
-  #curto  #cabelocurto   → Curto preto
-  #longo  #cabelolongo   → Longo castanho
-  #espetado  #cabeloespetado   → Espetado loiro
-  #afro  #blackpower  #cabeloafro  #cabeloblackpower   → Black power
-  #moicano  #cabelomoicano   → Moicano azul
-  #coque  #cabelocoque   → Coque rosa
-  #rabo  #cabelorabo  #rabodecavalo  #cabelorabodecavalo   → Rabo ruivo
-  #bob  #chanel  #cabelobob  #cabelochanel   → Chanel verde
-  #topete  #cabelotopete   → Topete branco
-  #chiquinha  #mariachiquinha  #cabelochiquinha  #cabelomariachiquinha   → Maria-chiquinha
-  #tranca  #cabelotranca   → Trança
-  #cacheado  #cabelocacheado   → Cacheado
-  #raspado  #cabeloraspado   → Raspado
-  #mullet  #cabelomullet   → Mullet
-
-== CAMISA (estampas) ==
-  #camisavermelha   → Vermelha
-  #camisaazul   → Azul
-  #camisaverde   → Verde
-  #camisaamarela   → Amarela
-  #camisaroxa   → Roxa
-  #camisalaranja   → Laranja
-  #camisabranca   → Branca
-  #camisapreta   → Preta
+=== CAMISA — estampas e modelos ===
   #listrada  #camisalistrada   → Listrada
   #xadrez  #camisaxadrez   → Xadrez
   #poa  #camisapoa   → Poá
   #camisacoracao   → Coração
   #camisaraio   → Raio
   #carinha  #camisacarinha   → Carinha
+  #camisavertical  #verticais   → Listras verticais
+  #metademetade   → Metade-metade
+  #havaiana  #camisahavaiana   → Havaiana
+  #onca  #camisaonca   → Onça
+  #camuflada  #camisacamuflada   → Camuflada
+  #camisarcoiris   → Arco-íris
+  #camisaestrela   → Estrela
+  #camisacaveira   → Caveira
+  #jaqueta   → Jaqueta
+  #colete   → Colete
+  #social  #camisasocial   → Social
+  #moletom   → Moletom
+  #camisa10  #dez   → Camisa 10
 
-== CALÇA / BERMUDA / SAIA ==
+=== CALÇA, BERMUDA E SAIA — modelos ===
   #jeans  #calcajeans   → Jeans
   #saiarosa   → Saia rosa
   #saiaxadrez   → Saia xadrez
-  #shorts  #bermuda  #bermudajeans   → Bermuda jeans
+  #bermuda  #bermudajeans  #shorts   → Bermuda jeans
   #bermudapreta   → Bermuda preta
   #bermudafloral   → Bermuda floral
   #saiaazul   → Saia azul
   #saiapreta   → Saia preta
+  #calcalistrada   → Calça listrada
+  #calcacamuflada   → Calça camuflada
+  #calcarasgada  #rasgada   → Calça rasgada
+  #bermudaxadrez   → Bermuda xadrez
+  #bermudasurf  #surf   → Bermuda surf
+  #saialonga   → Saia longa
+  #tutu   → Tutu
+  #shortinho   → Shortinho
 
-== CORES (qualquer uma, masculino ou feminino) ==
-  vermelho, azul, verde, amarelo, roxo, laranja, branco, preto, rosa, cinza, marrom, dourado, ciano, lilas, bege, vinho, marinho, turquesa, salmao, limao, prata, azulclaro, verdeescuro, pink, goiaba, ouro, cobre, grafite
+=== CALÇADOS — modelos ===
+  #chinelo   → Chinelo
+  #bota   → Bota
+  #patins   → Patins
+  #descalco   → Descalço
+  #pantufa   → Pantufa
+  #nadadeira  #pedepato   → Nadadeira
 
-  #camisa<cor>   #calca<cor>   #saia<cor>   #bermuda<cor>   #tenis<cor>   #sapato<cor>   #cabelo<cor>   #pele<cor>
-  Exemplos: #camisavermelha  #cabelorosa  #tenisazul  #peleverde  #saiaroxa  #bermudapreta
-  Peles naturais: #peleclara #pelebege #peleparda #pelemorena #pelemarrom #peleescura
+=== CORES ===
+Peças com cor livre:  #camisa<cor>  #calca<cor>  #saia<cor>  #bermuda<cor>  #tenis<cor>  #sapato<cor>  #cabelo<cor>  #pele<cor>
+Cores (masculino ou feminino):
+  vermelho, azul, verde, amarelo, roxo, laranja, branco, preto, rosa, cinza, marrom, dourado, ciano, lilas, bege, vinho, marinho, turquesa, salmao, limao, prata, azulclaro, verdeescuro, pink, goiaba, ouro, cobre, grafite, coral, mostarda, oliva, lavanda, menta, pessego, bordo, azulbebe, rosachoque, cinzaescuro, laranjaescuro, roxoescuro, rosabebe, terracota, verdeagua, neon, arcoiris
 
-Os códigos antigos (#A1D6F8B1) continuam funcionando.
+Exemplos:  #camisavermelha   #cabelorosa   #tenisazul   #peleverde   #saiaroxa   #bermudapreta   #cabeloarcoiris (muda de cor sozinho)
+Peles naturais:  #peleclara  #pelebege  #peleparda  #pelemorena  #pelemarrom  #peleescura
